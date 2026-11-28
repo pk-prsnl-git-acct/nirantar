@@ -1,7 +1,14 @@
 {
   "source": "https://nirantar.substack.com/feed",
-  "updatedAt": "2026-11-28T08:09:08.139Z",
+  "updatedAt": "2026-11-28T17:00:41.366Z",
   "posts": [
+    {
+      "title": "The Perimeter Problem | Issue #220",
+      "link": "https://nirantar.substack.com/p/the-perimeter-problem-2026-11-28",
+      "pubDate": "2026-11-28T04:23:23.000Z",
+      "dateLabel": "Issue #220 · Nov 28, 2026",
+      "description": "The Commerce Department's new export rule disconnected four Southeast Asian nations from Nvidia's AI supply chain this week."
+    },
     {
       "title": "The Execution Gap | Issue #219",
       "link": "https://nirantar.substack.com/p/the-execution-gap-2026-11-27",
@@ -36,13 +43,6 @@
       "pubDate": "2026-11-23T03:59:29.000Z",
       "dateLabel": "Issue #215 · Nov 23, 2026",
       "description": "Criminal probes, agentic privacy breaches, and the safety architect walking away: the costs of moving fast are arriving in bulk."
-    },
-    {
-      "title": "The Perimeter Problem | Issue #214",
-      "link": "https://nirantar.substack.com/p/the-perimeter-problem-2026-11-22",
-      "pubDate": "2026-11-22T04:20:28.000Z",
-      "dateLabel": "Issue #214 · Nov 22, 2026",
-      "description": "Chinese AI weights run freely on US compute. The BIS rule is pausing consumer SoCs. Amazon paid $7.5B for the software that makes geography irrelevant."
     }
   ]
 }
