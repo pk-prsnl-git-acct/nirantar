@@ -1,0 +1,49 @@
+{
+  "title": "The False *Floor*",
+  "dek": "Four barriers held. Everything that mattered walked around them. Blackwell racks in Shanghai. 21M chats at auction. 18% fake shopping. 1.7M malicious skills.",
+  "stories": [
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "Blackwell racks in Shanghai",
+      "number": "$14M",
+      "label": "loan used to pledge banned Blackwell racks in a Shanghai data center",
+      "headline": "The hardware got there before the rule that would have stopped it."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Character.ai data auction Dec 1",
+      "number": "$10M",
+      "label": "$10M bid covering 21M users' complete chat histories and profile data",
+      "headline": "The more expensive bid excludes user data. The cheaper one wants it."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "AI shopping sends 18% to fakes",
+      "number": "18%",
+      "label": "of AI shopping recommendations point to fake or invalid stores",
+      "headline": "AI referrals convert 68% better than other channels. That is why the fakes are there."
+    },
+    {
+      "section": "AI Models & Research",
+      "short": "1.7M malicious skill installs",
+      "number": "1.7M",
+      "label": "confirmed installs of one malicious AI skill family across registries",
+      "headline": "A compromised agent skill does not steal what the agent can see. It does what the agent can do."
+    },
+    {
+      "section": "AI Models & Research",
+      "short": "Anthropic: 70/80 planning split",
+      "number": "70%",
+      "label": "of planning decisions made by users; Claude handles 80% of execution",
+      "headline": "The expertise gap in AI coding is not about prompting. It is about knowing what direction to give."
+    }
+  ],
+  "still_signal": "Each barrier held as designed. The floor was elsewhere: hardware moved before the rule, bankruptcy law treats chat logs as assets, and agent skills route their payload through external URLs.",
+  "x_card_numbers": [
+    0,
+    1,
+    2
+  ],
+  "date": "2026-11-29",
+  "issue": 221
+}
