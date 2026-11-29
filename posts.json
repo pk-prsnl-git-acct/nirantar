@@ -1,7 +1,14 @@
 {
   "source": "https://nirantar.substack.com/feed",
-  "updatedAt": "2026-11-29T07:44:36.172Z",
+  "updatedAt": "2026-11-29T17:00:13.712Z",
   "posts": [
+    {
+      "title": "The False Floor | Issue #221",
+      "link": "https://nirantar.substack.com/p/the-false-floor-2026-11-29",
+      "pubDate": "2026-11-29T03:41:06.000Z",
+      "dateLabel": "Issue #221 · Nov 29, 2026",
+      "description": "Four separate stories this week share a structure: someone built a barrier, assumed the barrier was the floor, and discovered it was a wall with open space underneath."
+    },
     {
       "title": "The Perimeter Problem | Issue #220",
       "link": "https://nirantar.substack.com/p/the-perimeter-problem-2026-11-28",
@@ -36,13 +43,6 @@
       "pubDate": "2026-11-24T06:53:34.000Z",
       "dateLabel": "Issue #216 · Nov 24, 2026",
       "description": "Trump reinstated Nvidia's CEO. OpenAI proposed limits only it can verify. When everyone borrows governing authority, what does governance actually mean?"
-    },
-    {
-      "title": "The Bill Arrives | Issue #215",
-      "link": "https://nirantar.substack.com/p/the-bill-arrives-2026-11-23",
-      "pubDate": "2026-11-23T03:59:29.000Z",
-      "dateLabel": "Issue #215 · Nov 23, 2026",
-      "description": "Criminal probes, agentic privacy breaches, and the safety architect walking away: the costs of moving fast are arriving in bulk."
     }
   ]
 }
