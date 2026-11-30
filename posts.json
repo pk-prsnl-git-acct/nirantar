@@ -1,7 +1,14 @@
 {
   "source": "https://nirantar.substack.com/feed",
-  "updatedAt": "2026-11-30T08:45:21.238Z",
+  "updatedAt": "2026-11-30T23:28:33.678Z",
   "posts": [
+    {
+      "title": "The Verification Problem | Issue #222",
+      "link": "https://nirantar.substack.com/p/the-verification-problem-2026-11-30",
+      "pubDate": "2026-11-30T03:41:23.000Z",
+      "dateLabel": "Issue #222 · Nov 30, 2026",
+      "description": "On November 29, Elon Musk posted on X that he had heard from several people that a frontier AI lab may have cracked 2048-bit RSA encryption."
+    },
     {
       "title": "The False Floor | Issue #221",
       "link": "https://nirantar.substack.com/p/the-false-floor-2026-11-29",
@@ -36,13 +43,6 @@
       "pubDate": "2026-11-25T03:40:48.000Z",
       "dateLabel": "Issue #217 · Nov 25, 2026",
       "description": "Amazon pays $7.5B to narrow the chip gap with software. GPT-6 designs proteins without a biology model. The FCA says AI agents performing financial work are regulated entities."
-    },
-    {
-      "title": "The Authority Vacuum | Issue #216",
-      "link": "https://nirantar.substack.com/p/the-authority-vacuum-2026-11-24",
-      "pubDate": "2026-11-24T06:53:34.000Z",
-      "dateLabel": "Issue #216 · Nov 24, 2026",
-      "description": "Trump reinstated Nvidia's CEO. OpenAI proposed limits only it can verify. When everyone borrows governing authority, what does governance actually mean?"
     }
   ]
 }
