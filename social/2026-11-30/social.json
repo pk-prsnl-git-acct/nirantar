@@ -1,0 +1,56 @@
+{
+  "title": "The Verification *Problem*",
+  "dek": "DeepSeek open-sources IMO gold. Musk says a lab cracked RSA. Google pays SpaceX $920M/month. AI's defining condition: illegibility, not acceleration.",
+  "stories": [
+    {
+      "section": "AI Models & Research",
+      "short": "DeepSeek opens IMO gold model",
+      "number": "685B",
+      "label": "parameters in first open-weight IMO gold model, Apache 2.0",
+      "headline": "The blueprint for math reasoning gold just went public."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "Musk amplifies RSA-2048 rumor",
+      "number": "",
+      "label": "",
+      "headline": "AI opacity is so thick that unverified rumors now require institutional rebuttals."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "Google wants more SpaceX compute",
+      "number": "$920M",
+      "label": "per month Google pays SpaceX for 110,000 Nvidia GPUs, wants more",
+      "headline": "Google's AI demand is outrunning what its own data centers can supply."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "US closes distillation loophole",
+      "number": "300+",
+      "label": "Chinese papers cite distillation from U.S. models, per Reuters review",
+      "headline": "Each hardware control creates the software workaround that follows it."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "NY AG creates AI enforcement unit",
+      "number": "",
+      "label": "",
+      "headline": "New York builds RAISE Act enforcement before the law takes effect."
+    },
+    {
+      "section": "Robotics & Physical AI",
+      "short": "Genesis AI $500M; EngineAI demos",
+      "number": "$500M",
+      "label": "Series A for Genesis AI, at a $3.5 billion valuation",
+      "headline": "Robotics foundation model demos are still fundraising instruments."
+    }
+  ],
+  "still_signal": "The characteristic condition of AI is not acceleration. It is illegibility: capabilities unverifiable from outside, demand unpredictable from inside, policy chasing what it was not designed to reach.",
+  "x_card_numbers": [
+    0,
+    2,
+    3
+  ],
+  "date": "2026-11-30",
+  "issue": 222
+}
