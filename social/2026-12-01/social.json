@@ -1,0 +1,63 @@
+{
+  "title": "The Pacing *Paradox*",
+  "dek": "Ten days after the largest tech IPO in history, Dario Amodei proposed governments should pause frontier AI for 60 days. Anthropic's own delay: 14.",
+  "stories": [
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Anthropic: 14 days, asks for 60",
+      "number": "14 days",
+      "label": "Anthropic's self-imposed training delay, while calling for 60-90 day government pause powers",
+      "headline": "Anthropic raised $81B then called for industry slowdown. Its stock rose."
+    },
+    {
+      "section": "AI Models & Research",
+      "short": "OpenAI proposes cap it enforces",
+      "number": "",
+      "label": "",
+      "headline": "OpenAI proposed a superintelligence ceiling. Enforcement: OpenAI's own internal metrics."
+    },
+    {
+      "section": "AI Models & Research",
+      "short": "New benchmark: AI fails consulting",
+      "number": "",
+      "label": "",
+      "headline": "Top-MC tested frontier AI on incomplete business data. Consistent limitations found across five runs per task."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "Gemini API prices double today",
+      "number": "2x",
+      "label": "Gemini 4 Argon API prices: $2/$10 to $4/$20 per million tokens input/output, effective today",
+      "headline": "Google's Gemini 4 introductory pricing expired at midnight. API costs doubled."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "200K GPUs in Israeli AI factories",
+      "number": "200,000",
+      "label": "GPUs Nvidia is installing across Israeli AI factories through 2030",
+      "headline": "Nvidia committed 200,000 GPUs to Israeli AI factories through 2030. The infrastructure builds regardless."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "Apple pays publishers for Siri AI",
+      "number": "",
+      "label": "",
+      "headline": "Apple licensed news reporting for Siri AI answers with attribution links. Publishers accepted."
+    },
+    {
+      "section": "Robotics & Physical AI",
+      "short": "Delivery bots target 2027 scale",
+      "number": "",
+      "label": "",
+      "headline": "Serve Robotics and NVIDIA expand on delivery connectivity and simulation. Production target: 2027."
+    }
+  ],
+  "still_signal": "The entities proposing restraint are writing the frameworks, the pricing, the attribution rules. The only independent word today was the benchmark that found the systems wanting.",
+  "x_card_numbers": [
+    0,
+    3,
+    4
+  ],
+  "date": "2026-12-01",
+  "issue": 223
+}
