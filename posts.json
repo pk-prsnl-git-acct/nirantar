@@ -1,7 +1,14 @@
 {
   "source": "https://nirantar.substack.com/feed",
-  "updatedAt": "2026-12-01T16:18:32.201Z",
+  "updatedAt": "2026-12-02T13:58:31.985Z",
   "posts": [
+    {
+      "title": "The Pacing Paradox | Issue #223",
+      "link": "https://nirantar.substack.com/p/the-pacing-paradox-2026-12-01",
+      "pubDate": "2026-12-01T03:45:04.000Z",
+      "dateLabel": "Issue #223 · Dec 01, 2026",
+      "description": "Ten days after the IPO, the slowdown call. 14 days is not 60."
+    },
     {
       "title": "The Verification Problem | Issue #222",
       "link": "https://nirantar.substack.com/p/the-verification-problem-2026-11-30",
@@ -36,13 +43,6 @@
       "pubDate": "2026-11-26T04:02:51.000Z",
       "dateLabel": "Issue #218 · Nov 26, 2026",
       "description": "BIS closed the offshore chip loophole; CBS found $3B in Blackwell compute inside Chinese-owned US firms. XPENG's humanoid enters mass production. Walmart opens agent shopping for Black…"
-    },
-    {
-      "title": "The Specialist Discount | Issue #217",
-      "link": "https://nirantar.substack.com/p/the-specialist-discount-2026-11-25",
-      "pubDate": "2026-11-25T03:40:48.000Z",
-      "dateLabel": "Issue #217 · Nov 25, 2026",
-      "description": "Amazon pays $7.5B to narrow the chip gap with software. GPT-6 designs proteins without a biology model. The FCA says AI agents performing financial work are regulated entities."
     }
   ]
 }
