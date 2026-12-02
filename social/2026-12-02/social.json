@@ -1,0 +1,63 @@
+{
+  "title": "The *Control* Plane",
+  "dek": "AWS coded what agents can and cannot do. Parliament declined. OpenAI's round came in short. The governance layer is being built, but not by governments.",
+  "stories": [
+    {
+      "section": "Enterprise & Competition",
+      "short": "AWS builds agent control plane",
+      "number": "",
+      "label": "",
+      "headline": "Greenlight blocks agents mid-task; IAM gives each a verifiable identity at runtime."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "Amazon Ergo: open-weight on AWS",
+      "number": "",
+      "label": "",
+      "headline": "Open-weight model, AWS chip, AWS platform. The openness is at the customization layer."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "UK refuses AI law, twice",
+      "number": "1 year",
+      "label": "until EU AI Act high-risk provisions apply, with or without a UK law",
+      "headline": "Two committees asked. Government refused. EU enforcement: December 2, 2027."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "OpenAI raises half its target",
+      "number": "$20B",
+      "label": "round OpenAI is reportedly struggling to close; IPO slips to H1 2027",
+      "headline": "The capital markets gave frontier AI its first haircut. Correction or ceiling?"
+    },
+    {
+      "section": "Robotics & Physical AI",
+      "short": "Robot makers pivot to software",
+      "number": "60%+",
+      "label": "Serve Robotics guidance cut; hardware stalled while software revenue line grows",
+      "headline": "Hardware margins failed. The software license is the business. Physical AI found the formula."
+    },
+    {
+      "section": "AI Models & Research",
+      "short": "NeurIPS 2026 arrives Dec 6",
+      "number": "30,709",
+      "label": "valid NeurIPS 2026 submissions, record; 7,900 accepted at 25.7%",
+      "headline": "ML research runs at production pace. The bottleneck is now evaluation, not ideas."
+    },
+    {
+      "section": "Looking Ahead",
+      "short": "re:Invent Days 3-4 + NeurIPS",
+      "number": "",
+      "label": "",
+      "headline": "AWS re:Invent closes Dec 4. NeurIPS opens Dec 6 in Sydney, with RL alignment talks and 30K papers."
+    }
+  ],
+  "still_signal": "Control infrastructure is being built bottom-up, without mandate. AWS audits agents nobody registered; Parliament declined to govern; robot firms discovered the software is the product.",
+  "x_card_numbers": [
+    2,
+    3,
+    4
+  ],
+  "date": "2026-12-02",
+  "issue": 224
+}
