@@ -1,7 +1,14 @@
 {
   "source": "https://nirantar.substack.com/feed",
-  "updatedAt": "2026-12-02T13:58:31.985Z",
+  "updatedAt": "2026-12-03T16:42:01.060Z",
   "posts": [
+    {
+      "title": "The Control Plane | Issue #224",
+      "link": "https://nirantar.substack.com/p/the-control-plane-2026-12-02",
+      "pubDate": "2026-12-02T03:48:31.000Z",
+      "dateLabel": "Issue #224 · Dec 02, 2026",
+      "description": "When the governance layer is optional"
+    },
     {
       "title": "The Pacing Paradox | Issue #223",
       "link": "https://nirantar.substack.com/p/the-pacing-paradox-2026-12-01",
@@ -36,13 +43,6 @@
       "pubDate": "2026-11-27T03:46:14.000Z",
       "dateLabel": "Issue #219 · Nov 27, 2026",
       "description": "Today is Black Friday 2026."
-    },
-    {
-      "title": "The Permission Layer | Issue #218",
-      "link": "https://nirantar.substack.com/p/the-permission-layer-2026-11-26",
-      "pubDate": "2026-11-26T04:02:51.000Z",
-      "dateLabel": "Issue #218 · Nov 26, 2026",
-      "description": "BIS closed the offshore chip loophole; CBS found $3B in Blackwell compute inside Chinese-owned US firms. XPENG's humanoid enters mass production. Walmart opens agent shopping for Black…"
     }
   ]
 }
