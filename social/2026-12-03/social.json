@@ -1,0 +1,63 @@
+{
+  "title": "The Research *Turn*",
+  "dek": "AI agents just beat published CS researchers 58% of the time. $1.2B says that's not a demo. It's a direction.",
+  "stories": [
+    {
+      "section": "AI Models & Research",
+      "short": "AI beats published CS researchers",
+      "number": "58%",
+      "label": "of published CS research tasks improved by agents in 5 hours",
+      "headline": "FrontierCS 2: AI is now credibly improving peer-reviewed science."
+    },
+    {
+      "section": "AI Models & Research",
+      "short": "Discovery Loop raises $1.2B seed",
+      "number": "$1.2B",
+      "label": "seed round raised by Jeff Dean's 4-month-old AI research startup",
+      "headline": "Jeff Dean's Discovery Loop: $1.2B to let AI run its own experiments."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "OpenAI Dots now at $20/month",
+      "number": "$20",
+      "label": "per month for always-on AI agents, down from $100",
+      "headline": "Autonomous agents just became table stakes for a $20 subscription."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "Nvidia and SpaceX orbit AI compute",
+      "number": "72",
+      "label": "Rubin GPUs per orbital Kyber Galaxy rack, launching in 2027",
+      "headline": "Kyber Galaxy puts AI compute in orbit, above any single jurisdiction."
+    },
+    {
+      "section": "Robotics & Physical AI",
+      "short": "Humanoids hit Schaeffler's floors",
+      "number": "",
+      "label": "",
+      "headline": "Humanoid/Schaeffler: pilots becoming multi-site deployments, quietly."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Sanders declares AI emergency",
+      "number": "",
+      "label": "",
+      "headline": "The first real legislative pathway for AI governance arrives wrapped in a moratorium."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Anthropic: 6 weeks, not 14 days",
+      "number": "6 weeks",
+      "label": "minimum delay to Anthropic's next frontier model pretraining run",
+      "headline": "A correction: the Anthropic pause is six weeks minimum, not 14 days."
+    }
+  ],
+  "still_signal": "AI is now improving science, running experiments, acting in the world, and processing data in orbit. The governance responses were unilateral. The mechanism that is neither does not yet exist.",
+  "x_card_numbers": [
+    0,
+    1,
+    2
+  ],
+  "date": "2026-12-03",
+  "issue": 225
+}
