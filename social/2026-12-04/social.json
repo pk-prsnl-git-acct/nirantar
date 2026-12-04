@@ -1,0 +1,56 @@
+{
+  "title": "The Proof *Burden*",
+  "dek": "AI found a crack in post-quantum encryption while proving a 42-year conjecture. The institutions governing it have 27 days and no defined criteria.",
+  "stories": [
+    {
+      "section": "AI Models & Research",
+      "short": "Claude cracks post-quantum math",
+      "number": "2030",
+      "label": "NSA's post-quantum deadline, now compressed to 'immediate'",
+      "headline": "The safety target has known attack surfaces that weren't on the planning maps."
+    },
+    {
+      "section": "AI Models & Research",
+      "short": "DeepMind proves 42-year conjecture",
+      "number": "191",
+      "label": "pages in the AI-generated proof of a conjecture open since 1984",
+      "headline": "If the kernel matches the claim, the multi-agent paradigm just did frontier pure mathematics."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "DeepSeek tiers open-source models",
+      "number": "3",
+      "label": "safety tiers DeepSeek now applies to open-weight model releases",
+      "headline": "The most committed open-source lab just adopted the safety calculus it was never required to."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "Baseten raises $3B at $30B value",
+      "number": "$30B",
+      "label": "new valuation after tripling revenue, up from $11B in June",
+      "headline": "AI inference has cleared the utility threshold: the operational layer is now a material variable."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Huang admits chip smuggling",
+      "number": "6",
+      "label": "prior denials before Huang admitted Nvidia chips are reaching China",
+      "headline": "The question is now legal, not political: who knew what, and when."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "AI labs get 27-day safety deadline",
+      "number": "27",
+      "label": "days for six labs to establish safety teams and hire auditors",
+      "headline": "A deadline with no defined criteria is a commitment to show up, nothing more."
+    }
+  ],
+  "still_signal": "The institutions governing AI this week were catching up to capabilities from last year. That gap, not any finding, is the structural condition now.",
+  "x_card_numbers": [
+    1,
+    3,
+    5
+  ],
+  "date": "2026-12-04",
+  "issue": 226
+}
