@@ -1,7 +1,14 @@
 {
   "source": "https://nirantar.substack.com/feed",
-  "updatedAt": "2026-12-04T13:27:36.891Z",
+  "updatedAt": "2026-12-04T22:03:14.757Z",
   "posts": [
+    {
+      "title": "The Proof Burden | Issue #226",
+      "link": "https://nirantar.substack.com/p/the-proof-burden-2026-12-04",
+      "pubDate": "2026-12-04T03:59:34.000Z",
+      "dateLabel": "Issue #226 · Dec 04, 2026",
+      "description": "AI found a crack in post-quantum encryption. DeepMind proved a 42-year conjecture. Jensen Huang admitted chip smuggling before the Senate."
+    },
     {
       "title": "The Research Turn | Issue #225",
       "link": "https://nirantar.substack.com/p/the-research-turn-2026-12-03",
@@ -36,13 +43,6 @@
       "pubDate": "2026-11-29T03:41:06.000Z",
       "dateLabel": "Issue #221 · Nov 29, 2026",
       "description": "Four separate stories this week share a structure: someone built a barrier, assumed the barrier was the floor, and discovered it was a wall with open space underneath."
-    },
-    {
-      "title": "The Perimeter Problem | Issue #220",
-      "link": "https://nirantar.substack.com/p/the-perimeter-problem-2026-11-28",
-      "pubDate": "2026-11-28T04:23:23.000Z",
-      "dateLabel": "Issue #220 · Nov 28, 2026",
-      "description": "The Commerce Department's new export rule disconnected four Southeast Asian nations from Nvidia's AI supply chain this week."
     }
   ]
 }
