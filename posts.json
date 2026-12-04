@@ -1,7 +1,14 @@
 {
   "source": "https://nirantar.substack.com/feed",
-  "updatedAt": "2026-12-03T16:42:01.060Z",
+  "updatedAt": "2026-12-04T13:27:36.891Z",
   "posts": [
+    {
+      "title": "The Research Turn | Issue #225",
+      "link": "https://nirantar.substack.com/p/the-research-turn-2026-12-03",
+      "pubDate": "2026-12-03T03:36:43.000Z",
+      "dateLabel": "Issue #225 · Dec 03, 2026",
+      "description": "On the same day that AI agents were shown to improve peer-reviewed computer science research on more than half their attempts, a United States senator declared AI a national emergency on…"
+    },
     {
       "title": "The Control Plane | Issue #224",
       "link": "https://nirantar.substack.com/p/the-control-plane-2026-12-02",
@@ -36,13 +43,6 @@
       "pubDate": "2026-11-28T04:23:23.000Z",
       "dateLabel": "Issue #220 · Nov 28, 2026",
       "description": "The Commerce Department's new export rule disconnected four Southeast Asian nations from Nvidia's AI supply chain this week."
-    },
-    {
-      "title": "The Execution Gap | Issue #219",
-      "link": "https://nirantar.substack.com/p/the-execution-gap-2026-11-27",
-      "pubDate": "2026-11-27T03:46:14.000Z",
-      "dateLabel": "Issue #219 · Nov 27, 2026",
-      "description": "Today is Black Friday 2026."
     }
   ]
 }
