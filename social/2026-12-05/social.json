@@ -1,0 +1,77 @@
+{
+  "title": "The *Separation*",
+  "dek": "OpenAI stalls 20% below revenue targets. Nvidia discloses financial controls failures. Cognition closes $3 billion at $78 billion. The market is repricing, not retreating.",
+  "stories": [
+    {
+      "section": "AI Models & Research",
+      "short": "MiniMax M4 runs on Huawei chips",
+      "number": "42%",
+      "label": "MiniMax stock rally after M4 launch on Huawei Ascend chips",
+      "headline": "Every export control set against Nvidia-dependent Chinese AI is calibrated against a threat model already obsolete."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "Cognition raises $3B at $78B",
+      "number": "55x",
+      "label": "revenue multiple Cognition commands on its $1.4 billion run rate after three rounds in 2026",
+      "headline": "A 55x revenue multiple is a structural bet that engineering workflows are being repriced."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "OpenAI revenue flat at $50B",
+      "number": "20%",
+      "label": "below OpenAI's internal Q4 revenue target, per the Wall Street Journal",
+      "headline": "A platform stalling at its own target has a time-horizon problem, not just a product problem."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "China redirects Nvidia budgets home",
+      "number": "10,000",
+      "label": "H200 chips each held by ByteDance and Tencent before the pivot to domestic suppliers",
+      "headline": "The offshore compute workaround is closed; the pressure now goes into domestic capability."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "AWS agents get dollar spending caps",
+      "number": "",
+      "label": "",
+      "headline": "Dollar-denominated agent spending caps will reach enterprise procurement before most AI safety frameworks do."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Nvidia misses 10-Q on controls gap",
+      "number": "9.3%",
+      "label": "Nvidia intraday stock drop on its first missed quarterly filing since September 2006",
+      "headline": "A material weakness in an SEC filing changes what the board can claim not to have known."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "DoorDash hit by AI-aided attack",
+      "number": "",
+      "label": "",
+      "headline": "AI-assisted attacks now move faster than security response timelines designed to contain them."
+    },
+    {
+      "section": "Looking Ahead",
+      "short": "NeurIPS opens in Sydney Dec 6",
+      "number": "7,900",
+      "label": "papers accepted at NeurIPS 2026, conference runs December 6 to 13",
+      "headline": "NeurIPS is the last major checkpoint for where research consensus stands on alignment."
+    },
+    {
+      "section": "Looking Ahead",
+      "short": "Nvidia 10-Q due December 9",
+      "number": "",
+      "label": "",
+      "headline": "The scope of Nvidia's material weaknesses will determine whether this is a process problem or something broader."
+    }
+  ],
+  "still_signal": "The AI market today is not rising or falling; it is separating. The attack surface is already running faster than any response framework being written to contain it.",
+  "x_card_numbers": [
+    0,
+    2,
+    5
+  ],
+  "date": "2026-12-05",
+  "issue": 227
+}
