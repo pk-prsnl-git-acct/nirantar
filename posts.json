@@ -1,7 +1,14 @@
 {
   "source": "https://nirantar.substack.com/feed",
-  "updatedAt": "2026-12-05T08:06:53.384Z",
+  "updatedAt": "2026-12-05T17:19:32.344Z",
   "posts": [
+    {
+      "title": "The Separation | Issue #227",
+      "link": "https://nirantar.substack.com/p/the-separation-2026-12-05",
+      "pubDate": "2026-12-05T03:52:01.000Z",
+      "dateLabel": "Issue #227 · Dec 05, 2026",
+      "description": "OpenAI stalls 20% below target, Nvidia discloses material weaknesses, and Cognition closes at $78 billion. The AI market is repricing, not retreating."
+    },
     {
       "title": "The Proof Burden | Issue #226",
       "link": "https://nirantar.substack.com/p/the-proof-burden-2026-12-04",
@@ -36,13 +43,6 @@
       "pubDate": "2026-11-30T03:41:23.000Z",
       "dateLabel": "Issue #222 · Nov 30, 2026",
       "description": "On November 29, Elon Musk posted on X that he had heard from several people that a frontier AI lab may have cracked 2048-bit RSA encryption."
-    },
-    {
-      "title": "The False Floor | Issue #221",
-      "link": "https://nirantar.substack.com/p/the-false-floor-2026-11-29",
-      "pubDate": "2026-11-29T03:41:06.000Z",
-      "dateLabel": "Issue #221 · Nov 29, 2026",
-      "description": "Four separate stories this week share a structure: someone built a barrier, assumed the barrier was the floor, and discovered it was a wall with open space underneath."
     }
   ]
 }
