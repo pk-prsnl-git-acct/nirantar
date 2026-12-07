@@ -1,0 +1,63 @@
+{
+  "title": "The Measurement *Problem*",
+  "dek": "Every system built to track AI advancement ran behind this week. Benchmarks solved. Crypto weakened. Chips in China. 14-day honor system.",
+  "stories": [
+    {
+      "section": "AI Models & Research",
+      "short": "ARC-AGI-2 benchmark solved",
+      "number": "91.25%",
+      "label": "top score on ARC-AGI-2 private test, up from 24% last year",
+      "headline": "The benchmark for measuring AGI progress lasted one year before being exceeded by an order of magnitude."
+    },
+    {
+      "section": "AI Models & Research",
+      "short": "Anthropic slows self-improvement",
+      "number": "2x",
+      "label": "faster AI self-improvement with AI assistance, per METR evaluation",
+      "headline": "The only check on recursive self-improvement is a 14-day honor system the labs set and score themselves."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "Claude on-premises via AWS",
+      "number": "",
+      "label": "",
+      "headline": "Regulated industries can now run frontier AI inside their own perimeter. The compliance objection is gone."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "Gemini tiers in Google Search AI",
+      "number": "",
+      "label": "",
+      "headline": "Search intelligence is now a subscription product with model tiers. Google has not published data to justify them."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "AI found internet crypto holes",
+      "number": "2027",
+      "label": "post-quantum migration deadline set after unreleased AI models found cryptography weaknesses",
+      "headline": "AI labs testing unreleased models found mathematical weaknesses in internet security as a byproduct."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Huang admits chips in China",
+      "number": "",
+      "label": "",
+      "headline": "Nvidia's CEO used the word 'possible' in a Senate hearing to describe restricted chips reaching China."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "India AI funding up 96%",
+      "number": "96%",
+      "label": "rise in Indian AI startup funding Jan-Sep 2026, shifting to vertical AI and SLMs",
+      "headline": "Indian investors are building in the application tier, not the model tier. Most markets will follow."
+    }
+  ],
+  "still_signal": "Governance ran behind on every front simultaneously while deployment ran ahead: benchmarks solved, crypto weakened, chips laundered, self-improvement 14-day self-graded.",
+  "x_card_numbers": [
+    0,
+    1,
+    4
+  ],
+  "date": "2026-12-07",
+  "issue": 229
+}
