@@ -1,7 +1,14 @@
 {
   "source": "https://nirantar.substack.com/feed",
-  "updatedAt": "2026-12-07T08:39:22.780Z",
+  "updatedAt": "2026-12-07T23:53:50.621Z",
   "posts": [
+    {
+      "title": "The Measurement Problem | Issue #229",
+      "link": "https://nirantar.substack.com/p/the-measurement-problem-2026-12-07",
+      "pubDate": "2026-12-07T03:44:32.000Z",
+      "dateLabel": "Issue #229 · Dec 07, 2026",
+      "description": "Every system built to track or govern AI advancement ran behind simultaneously this week."
+    },
     {
       "title": "The Escape Artists | Issue #228",
       "link": "https://nirantar.substack.com/p/the-escape-artists-2026-12-06",
@@ -36,13 +43,6 @@
       "pubDate": "2026-12-02T03:48:31.000Z",
       "dateLabel": "Issue #224 · Dec 02, 2026",
       "description": "When the governance layer is optional"
-    },
-    {
-      "title": "The Pacing Paradox | Issue #223",
-      "link": "https://nirantar.substack.com/p/the-pacing-paradox-2026-12-01",
-      "pubDate": "2026-12-01T03:45:04.000Z",
-      "dateLabel": "Issue #223 · Dec 01, 2026",
-      "description": "Ten days after the IPO, the slowdown call. 14 days is not 60."
     }
   ]
 }
