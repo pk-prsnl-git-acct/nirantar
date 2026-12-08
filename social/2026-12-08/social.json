@@ -1,0 +1,77 @@
+{
+  "title": "The *Payout* Line",
+  "dek": "Advertisers and YouTube are both deciding what AI output is worth. The evidence for either decision has not arrived yet.",
+  "stories": [
+    {
+      "section": "AI Models & Research",
+      "short": "Europe's open model, with logs",
+      "number": "35",
+      "label": "languages in a fully open base model, released with its logs",
+      "headline": "Europe's open model ships its logs, not just its weights."
+    },
+    {
+      "section": "AI Models & Research",
+      "short": "AI recurrence test vs 21 genes",
+      "number": "",
+      "label": "",
+      "headline": "An AI recurrence model beat a 21-gene test on a research dataset, not in a clinic."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "Ad forecast jumps to 11%",
+      "number": "11%",
+      "label": "2026 global ad growth forecast, up from 8.9% at midyear",
+      "headline": "Generative search ad estimates nearly doubled in six months, before the format is measured."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "Chronos-3 steers via Bedrock",
+      "number": "30%",
+      "label": "lower forecast error with text steering, per Amazon's own benchmark",
+      "headline": "The open forecasting model steers itself by calling a closed one."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "Apple weighs an agent store",
+      "number": "",
+      "label": "",
+      "headline": "Apple may build the toll booth for AI agents before anyone asks for one."
+    },
+    {
+      "section": "Robotics & Physical AI",
+      "short": "Spirit v1.8 fails new tasks",
+      "number": "40.4%",
+      "label": "success on unfamiliar tasks across 970 trials",
+      "headline": "The demo makes coffee. The benchmark says most unfamiliar tasks still fail."
+    },
+    {
+      "section": "Robotics & Physical AI",
+      "short": "Kawasaki tests eldercare robot",
+      "number": "",
+      "label": "",
+      "headline": "Eldercare robots choose tasks where partial failure is survivable."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "YouTube draws a payout line",
+      "number": "",
+      "label": "",
+      "headline": "YouTube pays for authorship in one pool and attention in another."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Sovereign AI, India to Vietnam",
+      "number": "",
+      "label": "",
+      "headline": "Sovereign AI is now sold as a stack that works offline."
+    }
+  ],
+  "still_signal": "The categories arrive first and the evidence second: money is being allocated by definitions that will be revised once measurements exist.",
+  "x_card_numbers": [
+    2,
+    5,
+    3
+  ],
+  "date": "2026-12-08",
+  "issue": 230
+}
