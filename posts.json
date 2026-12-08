@@ -1,7 +1,14 @@
 {
   "source": "https://nirantar.substack.com/feed",
-  "updatedAt": "2026-12-08T11:02:42.632Z",
+  "updatedAt": "2026-12-08T23:39:00.670Z",
   "posts": [
+    {
+      "title": "The Payout Line | Issue #230",
+      "link": "https://nirantar.substack.com/p/the-payout-line-2026-12-08",
+      "pubDate": "2026-12-08T03:32:28.000Z",
+      "dateLabel": "Issue #230 · Dec 08, 2026",
+      "description": "Advertisers, YouTube and roboticists are all defining what AI output is worth before the measurements exist."
+    },
     {
       "title": "The Measurement Problem | Issue #229",
       "link": "https://nirantar.substack.com/p/the-measurement-problem-2026-12-07",
@@ -36,13 +43,6 @@
       "pubDate": "2026-12-03T03:36:43.000Z",
       "dateLabel": "Issue #225 · Dec 03, 2026",
       "description": "On the same day that AI agents were shown to improve peer-reviewed computer science research on more than half their attempts, a United States senator declared AI a national emergency on…"
-    },
-    {
-      "title": "The Control Plane | Issue #224",
-      "link": "https://nirantar.substack.com/p/the-control-plane-2026-12-02",
-      "pubDate": "2026-12-02T03:48:31.000Z",
-      "dateLabel": "Issue #224 · Dec 02, 2026",
-      "description": "When the governance layer is optional"
     }
   ]
 }
