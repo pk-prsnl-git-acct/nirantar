@@ -1,0 +1,70 @@
+{
+  "title": "The *Brake* Request",
+  "dek": "Microsoft, a trade group and Anthropic all want brakes on frontier AI. The question is who writes the first test, and who gets to pass it.",
+  "stories": [
+    {
+      "section": "AI Models & Research",
+      "short": "Anthropic bars crypto research",
+      "number": "5 months",
+      "label": "from the reported HAWK finding to Anthropic's cryptography ban",
+      "headline": "Anthropic's cryptography ban has no statute behind it, and nobody agrees who asked."
+    },
+    {
+      "section": "AI Models & Research",
+      "short": "OpenAI's unchecked 4D claim",
+      "number": "6",
+      "label": "manuscripts posted by OpenAI, none independently verified",
+      "headline": "Six manuscripts, one extraordinary claim, and no independent check yet."
+    },
+    {
+      "section": "AI Models & Research",
+      "short": "Agents top humans on 45 of 48",
+      "number": "45 of 48",
+      "label": "ML research tasks where at least one agent beat the best human",
+      "headline": "Agents beat the human best on 45 of 48 tasks, if any agent winning counts."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "Nvidia's 10-Q lands today",
+      "number": "7.8%",
+      "label": "one-day share drop after Nvidia's late-filing notice",
+      "headline": "Nvidia's auditor withdrew its controls opinion, and the stock moved 7.8%."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "UK pre-buys homegrown AI chips",
+      "number": "450",
+      "label": "jobs the UK says its chip purchases will support",
+      "headline": "The UK is turning chip startups into customers before they have scale."
+    },
+    {
+      "section": "Robotics & Physical AI",
+      "short": "China licenses its robot exports",
+      "number": "",
+      "label": "",
+      "headline": "A humanoid can now be a product, a weapon and a licensed export at once."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Industry drafts its own brakes",
+      "number": "2027",
+      "label": "when Microsoft wants frontier AI law passed (first half)",
+      "headline": "Microsoft wants a regulator that can block releases; the trade group wants one national rule."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Ireland takes a promise",
+      "number": "",
+      "label": "",
+      "headline": "Ireland's regulator got a promise not to train on agent-read messages, not a ban."
+    }
+  ],
+  "still_signal": "Capability is abundant; attestation is scarce. Auditors, topologists, statutes and regulators are all being asked to vouch for systems faster than they can.",
+  "x_card_numbers": [
+    2,
+    3,
+    0
+  ],
+  "date": "2026-12-09",
+  "issue": 231
+}
