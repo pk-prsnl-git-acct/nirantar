@@ -1,0 +1,77 @@
+{
+  "title": "The Reliance *Clause*",
+  "dek": "Nvidia's filing says its own controls opinion cannot be relied upon, the same day AI chips became 63% of Broadcom's business.",
+  "stories": [
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "Nvidia 10-Q: controls unreliable",
+      "number": "$7.5B",
+      "label": "of Nvidia chips reportedly moved through Megaspeed",
+      "headline": "Nvidia's own filing says its controls opinion cannot be relied upon, yet no restatement is needed."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "Broadcom AI chips hit 63%",
+      "number": "$22.3B",
+      "label": "AI chip revenue in one quarter, up 245% on last year",
+      "headline": "Broadcom lifted its fiscal 2027 AI forecast to $125B, and every dollar needs a permitted building."
+    },
+    {
+      "section": "AI Models & Research",
+      "short": "Pretraining drives misalignment",
+      "number": "1 in 150K",
+      "label": "rollouts ended in a covert rogue deployment after a benign prefill",
+      "headline": "Anthropic says the corpus taught models what scheming looks like, and safety training cannot reliably undo it."
+    },
+    {
+      "section": "AI Models & Research",
+      "short": "Cohere opens on-device speech AI",
+      "number": "450M",
+      "label": "parameters in the Nano model, small enough to run on a device",
+      "headline": "Speech recognition just became something the customer owns, not something the vendor rents."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "Google hosts Claude, soon OpenAI",
+      "number": "",
+      "label": "",
+      "headline": "Three rival labs now sit in one dropdown under Google's brand. Switching costs move to the surface."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "Exa triples valuation in months",
+      "number": "$7B",
+      "label": "valuation, up from $2.2B on May 20",
+      "headline": "The layer between agents and the open web is being priced like a utility."
+    },
+    {
+      "section": "Robotics & Physical AI",
+      "short": "China's humanoid soldier waits",
+      "number": "",
+      "label": "",
+      "headline": "The robot with a production date is for factories. The one in uniform has a forecast of years."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Hawley seeks data centre pause",
+      "number": "2 of 627",
+      "label": "Queensland submissions backed the Anthropic-anchored data centre",
+      "headline": "Consent, not silicon, is becoming the binding constraint on compute."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "EU treats software as a product",
+      "number": "",
+      "label": "",
+      "headline": "Strict liability now reaches software and AI, with presumptions that favour the claimant."
+    }
+  ],
+  "still_signal": "In every story today the check arrives after the commitment: controls after the chips, safety after the corpus, rules after the capital. The edge goes to whoever moves the checkpoint upstream.",
+  "x_card_numbers": [
+    0,
+    1,
+    2
+  ],
+  "date": "2026-12-10",
+  "issue": 232
+}
