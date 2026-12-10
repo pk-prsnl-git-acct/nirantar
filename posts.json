@@ -1,7 +1,14 @@
 {
   "source": "https://nirantar.substack.com/feed",
-  "updatedAt": "2026-12-09T11:44:33.489Z",
+  "updatedAt": "2026-12-10T03:22:52.161Z",
   "posts": [
+    {
+      "title": "The Brake Request | Issue #231",
+      "link": "https://nirantar.substack.com/p/the-brake-request-2026-12-09",
+      "pubDate": "2026-12-09T03:33:12.000Z",
+      "dateLabel": "Issue #231 · Dec 09, 2026",
+      "description": "Microsoft, a trade group and Anthropic are all asking for brakes on frontier AI, and nobody has settled who certifies them."
+    },
     {
       "title": "The Payout Line | Issue #230",
       "link": "https://nirantar.substack.com/p/the-payout-line-2026-12-08",
@@ -36,13 +43,6 @@
       "pubDate": "2026-12-04T03:59:34.000Z",
       "dateLabel": "Issue #226 · Dec 04, 2026",
       "description": "AI found a crack in post-quantum encryption. DeepMind proved a 42-year conjecture. Jensen Huang admitted chip smuggling before the Senate."
-    },
-    {
-      "title": "The Research Turn | Issue #225",
-      "link": "https://nirantar.substack.com/p/the-research-turn-2026-12-03",
-      "pubDate": "2026-12-03T03:36:43.000Z",
-      "dateLabel": "Issue #225 · Dec 03, 2026",
-      "description": "On the same day that AI agents were shown to improve peer-reviewed computer science research on more than half their attempts, a United States senator declared AI a national emergency on…"
     }
   ]
 }
