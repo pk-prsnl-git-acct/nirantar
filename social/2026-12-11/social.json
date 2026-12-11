@@ -1,0 +1,77 @@
+{
+  "title": "The Boundary *Problem*",
+  "dek": "Anthropic rates a risk uncertain with no incident, Nvidia backs $118B it has never paid, OpenAI cut risky messages 43%. Nobody has been wrong yet.",
+  "stories": [
+    {
+      "section": "AI Models & Research",
+      "short": "Anthropic: risk now 'uncertain'",
+      "number": "",
+      "label": "",
+      "headline": "A risk rating moved because confidence fell, not because anything happened."
+    },
+    {
+      "section": "AI Models & Research",
+      "short": "Mazda: better panel, worse car",
+      "number": "12.8%",
+      "label": "less airflow loss on one panel, while whole-car drag rose",
+      "headline": "Astra improved the part and worsened the whole. Mazda's second simulation caught it."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "Nscale pauses Anthropic campus",
+      "number": "$45B",
+      "label": "six-year compute deal, now waiting on financing",
+      "headline": "A buyer with an exit right and a builder without a lender is a firmness problem."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "Nvidia's $118B guarantee book",
+      "number": "$118B",
+      "label": "maximum guarantee exposure, with no payments made to date",
+      "headline": "No payments to date is true of every guarantee before its first claim."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "Anthropic backs Punctua",
+      "number": "",
+      "label": "",
+      "headline": "The lab that sells the models funds a firm whose pitch is that models are not the limit."
+    },
+    {
+      "section": "Robotics & Physical AI",
+      "short": "Reflection teaches existing arms",
+      "number": "",
+      "label": "",
+      "headline": "The nearest physical AI revenue is software sold to robots already on the floor."
+    },
+    {
+      "section": "Robotics & Physical AI",
+      "short": "WeRide cuts city launch time",
+      "number": "3-4 months",
+      "label": "to adapt a robotaxi to a new city, down from 8-10 months",
+      "headline": "WeRide's claim is that simulated miles can stand in for local ones."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Virginia targets the power cord",
+      "number": "$1M",
+      "label": "a day in fines proposed for firms breaking Virginia's AI rules",
+      "headline": "Virginia hosts the compute, so it proposes to regulate the building, not the weights."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "OpenAI's violence safeguards",
+      "number": "43%",
+      "label": "fewer risky messages inside ChatGPT, per OpenAI's own test",
+      "headline": "A metric that counts messages on one platform cannot tell reform from departure."
+    }
+  ],
+  "still_signal": "Every figure today is true inside a boundary the headline omits: one panel, one app, a guarantee book nobody has called. The edge is where the risk lives.",
+  "x_card_numbers": [
+    1,
+    3,
+    8
+  ],
+  "date": "2026-12-11",
+  "issue": 233
+}
