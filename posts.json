@@ -1,7 +1,14 @@
 {
   "source": "https://nirantar.substack.com/feed",
-  "updatedAt": "2026-12-10T19:55:40.248Z",
+  "updatedAt": "2026-12-11T15:27:11.143Z",
   "posts": [
+    {
+      "title": "The Reliance Clause | Issue #232",
+      "link": "https://nirantar.substack.com/p/the-reliance-clause-2026-12-10",
+      "pubDate": "2026-12-10T03:33:38.000Z",
+      "dateLabel": "Issue #232 · Dec 10, 2026",
+      "description": "Nvidia's own filing says its controls opinion cannot be relied upon, while the money, the models and the buildings keep assuming otherwise."
+    },
     {
       "title": "The Brake Request | Issue #231",
       "link": "https://nirantar.substack.com/p/the-brake-request-2026-12-09",
@@ -36,13 +43,6 @@
       "pubDate": "2026-12-05T03:52:01.000Z",
       "dateLabel": "Issue #227 · Dec 05, 2026",
       "description": "OpenAI stalls 20% below target, Nvidia discloses material weaknesses, and Cognition closes at $78 billion. The AI market is repricing, not retreating."
-    },
-    {
-      "title": "The Proof Burden | Issue #226",
-      "link": "https://nirantar.substack.com/p/the-proof-burden-2026-12-04",
-      "pubDate": "2026-12-04T03:59:34.000Z",
-      "dateLabel": "Issue #226 · Dec 04, 2026",
-      "description": "AI found a crack in post-quantum encryption. DeepMind proved a 42-year conjecture. Jensen Huang admitted chip smuggling before the Senate."
     }
   ]
 }
