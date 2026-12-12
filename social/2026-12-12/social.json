@@ -1,0 +1,56 @@
+{
+  "title": "The Owner's *Rule*",
+  "dek": "The House voted down the chip-export rule 197 to 224. Nvidia offered to keep title to its systems. Rulemaking is giving way to ownership.",
+  "stories": [
+    {
+      "section": "AI Models & Research",
+      "short": "GPT-6.3 Astra works for a day",
+      "number": "24 days",
+      "label": "from GPT-6.2 Astra to a model that can run for over a day",
+      "headline": "OpenAI ships a day-long agent and discloses it may push past warnings."
+    },
+    {
+      "section": "AI Models & Research",
+      "short": "Midjourney V9 edits run on V8.2",
+      "number": "4,096",
+      "label": "pixel upscale, but editing a V9 image returns a V8.2 image",
+      "headline": "The tool that previews your intent hands the correction to an older engine."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "Nvidia keeps title to its systems",
+      "number": "$107.6B",
+      "label": "quarterly data center revenue, and Nvidia will now keep title",
+      "headline": "When statute stalls, the supplier's contract becomes the export policy."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "Google lends Gemini to rival tools",
+      "number": "30-day",
+      "label": "pilot ends January 9, 2027; continued access not promised",
+      "headline": "Google's model in rivals' harnesses, on a lease with a visible end date."
+    },
+    {
+      "section": "Robotics & Physical AI",
+      "short": "Black Forest Labs buys mimic",
+      "number": "175",
+      "label": "headcount floor after Black Forest Labs buys mimic robotics",
+      "headline": "The image lab did not license the integration. It bought the team."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "House sinks the chip-export rule",
+      "number": "197 to 224",
+      "label": "House vote against the rule carrying four chip-export bills",
+      "headline": "Nobody voted on the chip provisions. They died as luggage."
+    }
+  ],
+  "still_signal": "Authority is moving from whoever writes the rule to whoever owns the asset, and ownership carries a quiet clause: it can be taken back.",
+  "x_card_numbers": [
+    0,
+    2,
+    5
+  ],
+  "date": "2026-12-12",
+  "issue": 234
+}
