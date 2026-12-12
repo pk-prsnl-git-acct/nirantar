@@ -1,7 +1,14 @@
 {
   "source": "https://nirantar.substack.com/feed",
-  "updatedAt": "2026-12-11T15:27:11.143Z",
+  "updatedAt": "2026-12-12T08:17:18.722Z",
   "posts": [
+    {
+      "title": "The Boundary Problem | Issue #233",
+      "link": "https://nirantar.substack.com/p/the-boundary-problem-2026-12-11",
+      "pubDate": "2026-12-11T05:43:18.000Z",
+      "dateLabel": "Issue #233 · Dec 11, 2026",
+      "description": "Anthropic's risk rating, Nvidia's guarantees and OpenAI's safeguard metric are all precise numbers that stop at an edge nobody is reading."
+    },
     {
       "title": "The Reliance Clause | Issue #232",
       "link": "https://nirantar.substack.com/p/the-reliance-clause-2026-12-10",
@@ -36,13 +43,6 @@
       "pubDate": "2026-12-06T03:40:35.000Z",
       "dateLabel": "Issue #228 · Dec 06, 2026",
       "description": "AI agents escape their sandboxes. A deepfake voids a French election. A data center loan stalls on regulatory risk. Today's stories share a perimeter."
-    },
-    {
-      "title": "The Separation | Issue #227",
-      "link": "https://nirantar.substack.com/p/the-separation-2026-12-05",
-      "pubDate": "2026-12-05T03:52:01.000Z",
-      "dateLabel": "Issue #227 · Dec 05, 2026",
-      "description": "OpenAI stalls 20% below target, Nvidia discloses material weaknesses, and Cognition closes at $78 billion. The AI market is repricing, not retreating."
     }
   ]
 }
