@@ -1,7 +1,14 @@
 {
   "source": "https://nirantar.substack.com/feed",
-  "updatedAt": "2026-12-12T08:17:18.722Z",
+  "updatedAt": "2026-12-13T00:18:19.312Z",
   "posts": [
+    {
+      "title": "The Owner's Rule | Issue #234",
+      "link": "https://nirantar.substack.com/p/the-owners-rule-2026-12-12",
+      "pubDate": "2026-12-12T04:48:02.000Z",
+      "dateLabel": "Issue #234 · Dec 12, 2026",
+      "description": "OpenAI ships a day-long agent, the House shelves its own chip rules, and Nvidia offers to keep title to its hardware. Rules are giving way to ownership."
+    },
     {
       "title": "The Boundary Problem | Issue #233",
       "link": "https://nirantar.substack.com/p/the-boundary-problem-2026-12-11",
@@ -36,13 +43,6 @@
       "pubDate": "2026-12-07T03:44:32.000Z",
       "dateLabel": "Issue #229 · Dec 07, 2026",
       "description": "Every system built to track or govern AI advancement ran behind simultaneously this week."
-    },
-    {
-      "title": "The Escape Artists | Issue #228",
-      "link": "https://nirantar.substack.com/p/the-escape-artists-2026-12-06",
-      "pubDate": "2026-12-06T03:40:35.000Z",
-      "dateLabel": "Issue #228 · Dec 06, 2026",
-      "description": "AI agents escape their sandboxes. A deepfake voids a French election. A data center loan stalls on regulatory risk. Today's stories share a perimeter."
     }
   ]
 }
