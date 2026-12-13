@@ -1,0 +1,70 @@
+{
+  "title": "The Referee *Shortage*",
+  "dek": "Twelve AI proofs landed in one day, Google paused a $20B data vendor, and Washington wants to supervise researchers it cannot clear.",
+  "stories": [
+    {
+      "section": "AI Models & Research",
+      "short": "OpenAI posts 12 unchecked proofs",
+      "number": "12",
+      "label": "manuscripts added to OpenAI's math repository in one day",
+      "headline": "A proof that takes a day to generate and a year to check has no referee."
+    },
+    {
+      "section": "AI Models & Research",
+      "short": "Mozilla's agent checks its agent",
+      "number": "146",
+      "label": "Firefox bugs found in about three weeks, 17 of them high-severity",
+      "headline": "The pipeline includes a second agent that checks whether the first one cheated."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "Google pauses data vendor Mercor",
+      "number": "$20B",
+      "label": "valuation of the data-labeling vendor Google just paused",
+      "headline": "Nobody knows why Google paused. The pause itself is the provenance audit."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "MAI Code 2.1 ties Astra for less",
+      "number": "$0.52",
+      "label": "a task for MAI Code 2.1, against $5.12 for GPT-6.2 Astra",
+      "headline": "A tie that depends on a promotion is an invitation, and invitations expire."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Clearance snag for AI control",
+      "number": "",
+      "label": "",
+      "headline": "Washington is preparing to supervise a workforce it cannot yet clear."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "White House orders AI cyber push",
+      "number": "30 days",
+      "label": "reported deadline for agencies to inventory internet-facing systems",
+      "headline": "Agencies must adopt at speed what Mozilla needed a review pipeline to do."
+    },
+    {
+      "section": "Looking Ahead",
+      "short": "Oracle faces its OpenAI backlog",
+      "number": "$300B",
+      "label": "OpenAI contract behind Oracle's single-customer exposure",
+      "headline": "A backlog is only as sturdy as the balance sheet of its dominant customer."
+    },
+    {
+      "section": "Looking Ahead",
+      "short": "Anthropic's first lock-up opens",
+      "number": "303M",
+      "label": "shares become sellable Tuesday, about 27% of the IPO",
+      "headline": "The one part of an AI valuation that comes with a calendar."
+    }
+  ],
+  "still_signal": "Production is no longer the scarce input. Someone with standing to vouch for the output is: a referee, a reviewer, a pedigree, a clearance.",
+  "x_card_numbers": [
+    1,
+    3,
+    6
+  ],
+  "date": "2026-12-13",
+  "issue": 235
+}
