@@ -1,7 +1,14 @@
 {
   "source": "https://nirantar.substack.com/feed",
-  "updatedAt": "2026-12-13T13:38:32.043Z",
+  "updatedAt": "2026-12-14T05:09:53.405Z",
   "posts": [
+    {
+      "title": "The Referee Shortage | Issue #235",
+      "link": "https://nirantar.substack.com/p/the-referee-shortage-2026-12-13",
+      "pubDate": "2026-12-13T04:31:14.000Z",
+      "dateLabel": "Issue #235 · Dec 13, 2026",
+      "description": "OpenAI posts 12 unchecked proofs, Google pauses a $20B data vendor, and Washington weighs clearances for researchers it cannot yet vet. Output is abundant; vouching is not."
+    },
     {
       "title": "The Owner's Rule | Issue #234",
       "link": "https://nirantar.substack.com/p/the-owners-rule-2026-12-12",
@@ -36,13 +43,6 @@
       "pubDate": "2026-12-08T03:32:28.000Z",
       "dateLabel": "Issue #230 · Dec 08, 2026",
       "description": "Advertisers, YouTube and roboticists are all defining what AI output is worth before the measurements exist."
-    },
-    {
-      "title": "The Measurement Problem | Issue #229",
-      "link": "https://nirantar.substack.com/p/the-measurement-problem-2026-12-07",
-      "pubDate": "2026-12-07T03:44:32.000Z",
-      "dateLabel": "Issue #229 · Dec 07, 2026",
-      "description": "Every system built to track or govern AI advancement ran behind simultaneously this week."
     }
   ]
 }
