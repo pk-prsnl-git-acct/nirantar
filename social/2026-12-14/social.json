@@ -1,0 +1,70 @@
+{
+  "title": "The *Access* List",
+  "dek": "A prime minister queues for model access as Meta shuts a rival out. The argument has moved from what AI can do to who is let in.",
+  "stories": [
+    {
+      "section": "AI Models & Research",
+      "short": "A bare harness beats the vendors",
+      "number": "45%",
+      "label": "lower cost than first-party harnesses, in Microsoft's own benchmarks",
+      "headline": "Scaffolding depreciates every time the model underneath improves."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "OpenAI misses enterprise target",
+      "number": "42%",
+      "label": "under its internal target for November enterprise sales, per the WSJ",
+      "headline": "A contract that can be swapped is renegotiated at every release."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "Meta shuts Instinct off WhatsApp",
+      "number": "$10B",
+      "label": "reported value of the agent losing WhatsApp in most markets today",
+      "headline": "Whoever owns the inbox decides which agents may act inside it."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "Blackwell traces in China models",
+      "number": "126,000",
+      "label": "Blackwell GPUs one estimate says Chinese operators can reach worldwide",
+      "headline": "Export rules govern where a chip ships. What matters is who can use it."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "Computer prices hit a record rise",
+      "number": "10.5%",
+      "label": "annual rise in US computer prices to November, per FT analysis",
+      "headline": "The AI build-out has started showing up at the checkout."
+    },
+    {
+      "section": "Robotics & Physical AI",
+      "short": "Unitree hands agents its robots",
+      "number": "",
+      "label": "",
+      "headline": "The file that taught agents your build script now teaches them to move an arm."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Albanese asks for model access",
+      "number": "20",
+      "label": "large Australian companies reported disrupted by the hacking wave",
+      "headline": "A regulator sets terms. A customer asks for allocation."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Goldman weighs fewer juniors",
+      "number": "10%",
+      "label": "minimum cut to junior banker hiring under discussion, per Bloomberg",
+      "headline": "The saving lands this year. The missing vice president lands around 2033."
+    }
+  ],
+  "still_signal": "What is rationed today is not intelligence but the way in. Where the gate is thick, someone private decides who passes, and governments stand in line.",
+  "x_card_numbers": [
+    1,
+    3,
+    4
+  ],
+  "date": "2026-12-14",
+  "issue": 236
+}
