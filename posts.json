@@ -1,7 +1,14 @@
 {
   "source": "https://nirantar.substack.com/feed",
-  "updatedAt": "2026-12-14T05:09:53.405Z",
+  "updatedAt": "2026-12-15T02:18:18.181Z",
   "posts": [
+    {
+      "title": "The Access List | Issue #236",
+      "link": "https://nirantar.substack.com/p/the-access-list-2026-12-14",
+      "pubDate": "2026-12-14T03:38:07.000Z",
+      "dateLabel": "Issue #236 · Dec 14, 2026",
+      "description": "A prime minister asks for model access, Meta shuts a rival agent out, and Blackwell fingerprints surface in China."
+    },
     {
       "title": "The Referee Shortage | Issue #235",
       "link": "https://nirantar.substack.com/p/the-referee-shortage-2026-12-13",
@@ -36,13 +43,6 @@
       "pubDate": "2026-12-09T03:33:12.000Z",
       "dateLabel": "Issue #231 · Dec 09, 2026",
       "description": "Microsoft, a trade group and Anthropic are all asking for brakes on frontier AI, and nobody has settled who certifies them."
-    },
-    {
-      "title": "The Payout Line | Issue #230",
-      "link": "https://nirantar.substack.com/p/the-payout-line-2026-12-08",
-      "pubDate": "2026-12-08T03:32:28.000Z",
-      "dateLabel": "Issue #230 · Dec 08, 2026",
-      "description": "Advertisers, YouTube and roboticists are all defining what AI output is worth before the measurements exist."
     }
   ]
 }
