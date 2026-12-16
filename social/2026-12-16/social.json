@@ -1,0 +1,77 @@
+{
+  "title": "The House *Rules*",
+  "dek": "The G20 renamed AI and left the rules to each country. Meanwhile suppliers and attackers are setting limits of their own.",
+  "stories": [
+    {
+      "section": "Policy, Economy & Society",
+      "short": "The G20 agrees on a name",
+      "number": "",
+      "label": "",
+      "headline": "The G20 settled what to call AI and left what to do about it to each member."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "OpenAI pitches a federal regulator",
+      "number": "72 hours",
+      "label": "incident reporting window in a new Senate bill on frontier models",
+      "headline": "The largest lab is asking to be inspected while the inspection is still being designed."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "AI tool hits government servers",
+      "number": "81",
+      "label": "US government servers backdoored in under 13 hours, per InfraWatch",
+      "headline": "The patch existed. The attacker no longer needed shifts or sleep."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "Nvidia halts legal China sales",
+      "number": "$11.05B",
+      "label": "from China and Hong Kong customers in Nvidia's October quarter",
+      "headline": "Permitted to sell is no longer the same as willing to sell."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "Amazon gets a year to pay",
+      "number": "364 days",
+      "label": "reported time Amazon has to pay Nvidia for its most advanced chips",
+      "headline": "A sale with a year to pay is also a loan."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "Wikipedia's hardware bill jumps",
+      "number": "$13M",
+      "label": "expected hardware spend this year, against a usual $4M to $5M",
+      "headline": "The encyclopedia that helped teach the models is now outbid for parts."
+    },
+    {
+      "section": "AI Models & Research",
+      "short": "OpenAI limits self-improvement",
+      "number": "",
+      "label": "",
+      "headline": "OpenAI rules out the full self-improving loop. The word doing the work is full."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "Google's free errand agent",
+      "number": "",
+      "label": "",
+      "headline": "Your staff will meet this agent at home before IT meets it at work."
+    },
+    {
+      "section": "Robotics & Physical AI",
+      "short": "A motor maker raises $80M",
+      "number": "$80M",
+      "label": "raised by Westmag to make robot and drone motors in the US",
+      "headline": "A robot with an excellent brain and no actuators is a very expensive opinion."
+    }
+  ],
+  "still_signal": "The rule that governs you is increasingly the one somebody actually enforces: a supplier, an attacker or a creditor.",
+  "x_card_numbers": [
+    2,
+    4,
+    5
+  ],
+  "date": "2026-12-16",
+  "issue": 238
+}
