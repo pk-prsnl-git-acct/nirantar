@@ -1,7 +1,14 @@
 {
   "source": "https://nirantar.substack.com/feed",
-  "updatedAt": "2026-12-15T21:53:42.894Z",
+  "updatedAt": "2026-12-16T11:49:01.319Z",
   "posts": [
+    {
+      "title": "The Exit Clause | Issue #237",
+      "link": "https://nirantar.substack.com/p/the-exit-clause-2026-12-15",
+      "pubDate": "2026-12-15T03:22:19.000Z",
+      "dateLabel": "Issue #237 · Dec 15, 2026",
+      "description": "Oracle strikes contracts from its backlog, Cloudflare books an $8.6B CPU deal, and the G20 warns without a text."
+    },
     {
       "title": "The Access List | Issue #236",
       "link": "https://nirantar.substack.com/p/the-access-list-2026-12-14",
@@ -36,13 +43,6 @@
       "pubDate": "2026-12-10T03:33:38.000Z",
       "dateLabel": "Issue #232 · Dec 10, 2026",
       "description": "Nvidia's own filing says its controls opinion cannot be relied upon, while the money, the models and the buildings keep assuming otherwise."
-    },
-    {
-      "title": "The Brake Request | Issue #231",
-      "link": "https://nirantar.substack.com/p/the-brake-request-2026-12-09",
-      "pubDate": "2026-12-09T03:33:12.000Z",
-      "dateLabel": "Issue #231 · Dec 09, 2026",
-      "description": "Microsoft, a trade group and Anthropic are all asking for brakes on frontier AI, and nobody has settled who certifies them."
     }
   ]
 }
