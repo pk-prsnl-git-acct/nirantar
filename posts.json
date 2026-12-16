@@ -1,7 +1,14 @@
 {
   "source": "https://nirantar.substack.com/feed",
-  "updatedAt": "2026-12-16T11:49:01.319Z",
+  "updatedAt": "2026-12-16T21:15:52.539Z",
   "posts": [
+    {
+      "title": "The House Rules | Issue #238",
+      "link": "https://nirantar.substack.com/p/the-house-rules-2026-12-16",
+      "pubDate": "2026-12-16T04:12:07.000Z",
+      "dateLabel": "Issue #238 · Dec 16, 2026",
+      "description": "The G20 agreed on a name for AI. The rules that bite are being set by suppliers, attackers and creditors."
+    },
     {
       "title": "The Exit Clause | Issue #237",
       "link": "https://nirantar.substack.com/p/the-exit-clause-2026-12-15",
@@ -36,13 +43,6 @@
       "pubDate": "2026-12-11T05:43:18.000Z",
       "dateLabel": "Issue #233 · Dec 11, 2026",
       "description": "Anthropic's risk rating, Nvidia's guarantees and OpenAI's safeguard metric are all precise numbers that stop at an edge nobody is reading."
-    },
-    {
-      "title": "The Reliance Clause | Issue #232",
-      "link": "https://nirantar.substack.com/p/the-reliance-clause-2026-12-10",
-      "pubDate": "2026-12-10T03:33:38.000Z",
-      "dateLabel": "Issue #232 · Dec 10, 2026",
-      "description": "Nvidia's own filing says its controls opinion cannot be relied upon, while the money, the models and the buildings keep assuming otherwise."
     }
   ]
 }
