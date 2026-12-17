@@ -1,0 +1,63 @@
+{
+  "title": "The Self-*Inspectors*",
+  "dek": "Four states sued nine AI companies for grading their own homework. Across every story today, the verifier is the party being verified.",
+  "stories": [
+    {
+      "section": "AI Models & Research",
+      "short": "Gemini finds the door",
+      "number": "100",
+      "label": "critical vulnerabilities found by Gemini Titanium in 48 hours",
+      "headline": "Discovery is industrialised. Remediation is not."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "The lender who sells chips",
+      "number": "$17 billion",
+      "label": "reported debt talks for Anthropic to buy Nvidia chips",
+      "headline": "The supplier guarantees the loan that pays the supplier."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "Samsung triples down on Texas",
+      "number": "$133 billion",
+      "label": "Samsung's Texas commitment, up from $37 billion",
+      "headline": "Fabs sized by optimists and financed by lenders."
+    },
+    {
+      "section": "Robotics & Physical AI",
+      "short": "Robots that last seven minutes",
+      "number": "6 minutes",
+      "label": "task hold time for Physical Intelligence's π1, up from 39 seconds",
+      "headline": "Endurance is the benchmark that turns a demo into a shift."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Four states sue nine labs",
+      "number": "110-page",
+      "label": "complaint filed in federal court in Rhode Island",
+      "headline": "The relief sought is a regulatory design brief handed to a judge."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Accord adds two names",
+      "number": "",
+      "label": "",
+      "headline": "A voluntary pledge, granted by the White House, with no penalties."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Goldman cuts AI jobs drag",
+      "number": "5,000",
+      "label": "US jobs a month dragged by AI, down from 16,000",
+      "headline": "A forecast that shrinks while adoption climbs is measuring the measurement."
+    }
+  ],
+  "still_signal": "Verification is being supplied by the party being verified, and the next year will be decided by who takes that job away.",
+  "x_card_numbers": [
+    1,
+    2,
+    4
+  ],
+  "date": "2026-12-17",
+  "issue": 239
+}
