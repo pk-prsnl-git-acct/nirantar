@@ -1,7 +1,14 @@
 {
   "source": "https://nirantar.substack.com/feed",
-  "updatedAt": "2026-12-17T06:13:28.412Z",
+  "updatedAt": "2026-12-17T13:32:10.114Z",
   "posts": [
+    {
+      "title": "The Self-Inspectors | Issue #239",
+      "link": "https://nirantar.substack.com/p/the-self-inspectors-2026-12-17",
+      "pubDate": "2026-12-17T03:21:33.000Z",
+      "dateLabel": "Issue #239 · Dec 17, 2026",
+      "description": "Four states sued nine AI companies for inspecting themselves. Every story today asks who verifies the work."
+    },
     {
       "title": "The House Rules | Issue #238",
       "link": "https://nirantar.substack.com/p/the-house-rules-2026-12-16",
@@ -36,13 +43,6 @@
       "pubDate": "2026-12-12T04:48:02.000Z",
       "dateLabel": "Issue #234 · Dec 12, 2026",
       "description": "OpenAI ships a day-long agent, the House shelves its own chip rules, and Nvidia offers to keep title to its hardware. Rules are giving way to ownership."
-    },
-    {
-      "title": "The Boundary Problem | Issue #233",
-      "link": "https://nirantar.substack.com/p/the-boundary-problem-2026-12-11",
-      "pubDate": "2026-12-11T05:43:18.000Z",
-      "dateLabel": "Issue #233 · Dec 11, 2026",
-      "description": "Anthropic's risk rating, Nvidia's guarantees and OpenAI's safeguard metric are all precise numbers that stop at an edge nobody is reading."
     }
   ]
 }
