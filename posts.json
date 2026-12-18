@@ -1,7 +1,14 @@
 {
   "source": "https://nirantar.substack.com/feed",
-  "updatedAt": "2026-12-18T05:39:57.110Z",
+  "updatedAt": "2026-12-18T13:05:19.308Z",
   "posts": [
+    {
+      "title": "The Off Switch | Issue #240",
+      "link": "https://nirantar.substack.com/p/the-off-switch-2026-12-18",
+      "pubDate": "2026-12-18T04:30:54.000Z",
+      "dateLabel": "Issue #240 · Dec 18, 2026",
+      "description": "Schools got an AI off switch from Google. Agents got the keys to your Mac. Who holds the switch is the story."
+    },
     {
       "title": "The Self-Inspectors | Issue #239",
       "link": "https://nirantar.substack.com/p/the-self-inspectors-2026-12-17",
@@ -36,13 +43,6 @@
       "pubDate": "2026-12-13T04:31:14.000Z",
       "dateLabel": "Issue #235 · Dec 13, 2026",
       "description": "OpenAI posts 12 unchecked proofs, Google pauses a $20B data vendor, and Washington weighs clearances for researchers it cannot yet vet. Output is abundant; vouching is not."
-    },
-    {
-      "title": "The Owner's Rule | Issue #234",
-      "link": "https://nirantar.substack.com/p/the-owners-rule-2026-12-12",
-      "pubDate": "2026-12-12T04:48:02.000Z",
-      "dateLabel": "Issue #234 · Dec 12, 2026",
-      "description": "OpenAI ships a day-long agent, the House shelves its own chip rules, and Nvidia offers to keep title to its hardware. Rules are giving way to ownership."
     }
   ]
 }
