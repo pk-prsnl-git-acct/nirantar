@@ -1,0 +1,70 @@
+{
+  "title": "The Off *Switch*",
+  "dek": "Schools got an AI off switch from Google. Agents got the keys to your Mac. Control is arriving after deployment, not before.",
+  "stories": [
+    {
+      "section": "Enterprise & Competition",
+      "short": "Skydive drives your Mac",
+      "number": "$500",
+      "label": "Pro tier price for Skydive's Fastest setting",
+      "headline": "Sell the removal of latency and you have sold the removal of review."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "Eight agents per employee",
+      "number": "43,000",
+      "label": "Anthropic internal agents, against 5,300 employees",
+      "headline": "A lab that treats agents as headcount, not as a feature."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "The PLA's Nvidia shopping list",
+      "number": "300+",
+      "label": "PLA procurement projects pursuing Nvidia chips since 2023",
+      "headline": "A standing purchasing programme with a paper trail, not a smuggling anecdote."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "Agents run on CPUs",
+      "number": "$8.6B",
+      "label": "Cloudflare's seven-year CPU compute deal with a US AI lab",
+      "headline": "The next capacity squeeze may not be the chip everyone is watching."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Google builds the exit ramp",
+      "number": "$1 billion",
+      "label": "reported FTC settlement over students' privacy",
+      "headline": "An off switch that appears only under legal pressure was always a choice."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Black October's sequel",
+      "number": "1,500",
+      "label": "cyberattacks reported in November, up 64% from October",
+      "headline": "The patch existed. The agent arrived in the gap before it was installed."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Productivity nobody is paid for",
+      "number": "20%",
+      "label": "productivity rise in AI-exposed industries since late 2022",
+      "headline": "The same chart reads as a triumph to employers and a grievance to workers."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "A recruitment front, switched off",
+      "number": "12",
+      "label": "Claude accounts banned in the Skala operation",
+      "headline": "The safeguard worked because three labs compared notes."
+    }
+  ],
+  "still_signal": "Controls are being granted only after deployment has become load-bearing. The best time to ask for the switch is the day before you need it.",
+  "x_card_numbers": [
+    2,
+    5,
+    1
+  ],
+  "date": "2026-12-18",
+  "issue": 240
+}
