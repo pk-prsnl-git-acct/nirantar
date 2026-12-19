@@ -1,0 +1,42 @@
+{
+  "title": "The Unsigned *Terms*",
+  "dek": "Four states want a court to pause frontier AI. Beijing says chips will flow. Nvidia already stopped shipping.",
+  "stories": [
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Four states sue nine AI developers",
+      "number": "9",
+      "label": "defendants named in the four-state suit for pre-release review",
+      "headline": "States are borrowing a judge to build the licensing regime Congress would not."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "A chip readout without a licence",
+      "number": "$35 billion",
+      "label": "in Chinese orders for a newer Nvidia chip, shipments cancelled",
+      "headline": "Beijing says more chips will flow. The one company that sells them already walked away."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "Apple's memory deal for modems",
+      "number": "$8.5 billion",
+      "label": "in Apple commitments to Micron, production starting 2028",
+      "headline": "The largest memory commitment of the week protects the part of the supply chain that is not scarce."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "Ten gas plants for one Meta campus",
+      "number": "5.2 GW",
+      "label": "of new gas capacity proposed for Meta's Louisiana campus",
+      "headline": "A 15-year contract is underwriting assets built to last far longer."
+    }
+  ],
+  "still_signal": "Every promise today is denominated in a future its signatory does not control. Watch which ones acquire a signature.",
+  "x_card_numbers": [
+    0,
+    1,
+    2
+  ],
+  "date": "2026-12-19",
+  "issue": 241
+}
