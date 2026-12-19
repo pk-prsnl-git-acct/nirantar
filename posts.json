@@ -1,7 +1,14 @@
 {
   "source": "https://nirantar.substack.com/feed",
-  "updatedAt": "2026-12-19T05:29:56.262Z",
+  "updatedAt": "2026-12-19T12:35:36.924Z",
   "posts": [
+    {
+      "title": "The Unsigned Terms | Issue #241",
+      "link": "https://nirantar.substack.com/p/the-unsigned-terms-2026-12-19",
+      "pubDate": "2026-12-19T03:20:57.000Z",
+      "dateLabel": "Issue #241 · Dec 19, 2026",
+      "description": "Four states sue for a model pause, Beijing claims a chip deal Nvidia already walked away from, and every big commitment today lacks a signature."
+    },
     {
       "title": "The Off Switch | Issue #240",
       "link": "https://nirantar.substack.com/p/the-off-switch-2026-12-18",
@@ -36,13 +43,6 @@
       "pubDate": "2026-12-14T03:38:07.000Z",
       "dateLabel": "Issue #236 · Dec 14, 2026",
       "description": "A prime minister asks for model access, Meta shuts a rival agent out, and Blackwell fingerprints surface in China."
-    },
-    {
-      "title": "The Referee Shortage | Issue #235",
-      "link": "https://nirantar.substack.com/p/the-referee-shortage-2026-12-13",
-      "pubDate": "2026-12-13T04:31:14.000Z",
-      "dateLabel": "Issue #235 · Dec 13, 2026",
-      "description": "OpenAI posts 12 unchecked proofs, Google pauses a $20B data vendor, and Washington weighs clearances for researchers it cannot yet vet. Output is abundant; vouching is not."
     }
   ]
 }
