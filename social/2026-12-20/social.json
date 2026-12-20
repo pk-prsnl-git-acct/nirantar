@@ -1,0 +1,77 @@
+{
+  "title": "The Fifty-One *Percent*",
+  "dek": "Washington, a court and OpenAI each claim oversight of AI they can only partly see. The people doing the supervising are shrinking.",
+  "stories": [
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Chip kill switch within a month",
+      "number": "15 percent",
+      "label": "of certain China chip revenues already goes to the government",
+      "headline": "A state that owns part of the industry now wants a remote disable inside the product."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Google's $1B children's bill",
+      "number": "$1 billion",
+      "label": "record COPPA penalty over Gemini for under-13 users",
+      "headline": "The remedy for a default is an opt-out, and only schools and parents get it."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Character.AI sold for scraps",
+      "number": "21 million",
+      "label": "US accounts sold for almost $25 million, 2.1 million of them minors",
+      "headline": "The last asset a failed AI company prices is its users' most personal conversations."
+    },
+    {
+      "section": "AI Models & Research",
+      "short": "OpenAI can see half its agents",
+      "number": "51 percent",
+      "label": "of the most important agent research decisions correctly identified",
+      "headline": "Codex decisions grew twice as fast as traffic, and the humans catch about half."
+    },
+    {
+      "section": "AI Models & Research",
+      "short": "Gemini Helium undercuts rivals",
+      "number": "25 percent",
+      "label": "below comparable OpenAI and Anthropic models, per CNBC",
+      "headline": "A one-month model cycle with a quarter off the price list."
+    },
+    {
+      "section": "AI Models & Research",
+      "short": "Meta Glimmer 1.5 counts tokens",
+      "number": "89 million",
+      "label": "output tokens vs 175 million for Qwen4-35B-A3B",
+      "headline": "Open weights now compete on who thinks cheapest, not who scores highest."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "CarMax call centre down to 900",
+      "number": "900",
+      "label": "call centre associates, from more than 3,000",
+      "headline": "The first function to lose two thirds of its staff is the one that talks to customers."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "Micron falls, Huawei counts",
+      "number": "11 percent",
+      "label": "drop in Micron shares after its sales outlook disappointed",
+      "headline": "The memory market is a chokepoint priced as a cycle."
+    },
+    {
+      "section": "Robotics & Physical AI",
+      "short": "Deere buys orchard vision",
+      "number": "",
+      "label": "",
+      "headline": "Incumbents buy the sensing layer and plan to keep the margin on the machine."
+    }
+  ],
+  "still_signal": "Regulators ask for control after the fact while businesses cut the people who would exercise it. Oversight is a feature; capacity to perform it is the cost line.",
+  "x_card_numbers": [
+    3,
+    1,
+    6
+  ],
+  "date": "2026-12-20",
+  "issue": 242
+}
