@@ -1,7 +1,14 @@
 {
   "source": "https://nirantar.substack.com/feed",
-  "updatedAt": "2026-12-20T05:23:23.919Z",
+  "updatedAt": "2026-12-20T12:41:26.146Z",
   "posts": [
+    {
+      "title": "The Fifty-One Percent | Issue #242",
+      "link": "https://nirantar.substack.com/p/the-fifty-one-percent-2026-12-20",
+      "pubDate": "2026-12-20T03:31:59.000Z",
+      "dateLabel": "Issue #242 · Dec 20, 2026",
+      "description": "OpenAI can identify its agents' key decisions half the time, Washington wants a kill switch in chips, and Google pays $1 billion for a default."
+    },
     {
       "title": "The Unsigned Terms | Issue #241",
       "link": "https://nirantar.substack.com/p/the-unsigned-terms-2026-12-19",
@@ -36,13 +43,6 @@
       "pubDate": "2026-12-15T03:22:19.000Z",
       "dateLabel": "Issue #237 · Dec 15, 2026",
       "description": "Oracle strikes contracts from its backlog, Cloudflare books an $8.6B CPU deal, and the G20 warns without a text."
-    },
-    {
-      "title": "The Access List | Issue #236",
-      "link": "https://nirantar.substack.com/p/the-access-list-2026-12-14",
-      "pubDate": "2026-12-14T03:38:07.000Z",
-      "dateLabel": "Issue #236 · Dec 14, 2026",
-      "description": "A prime minister asks for model access, Meta shuts a rival agent out, and Blackwell fingerprints surface in China."
     }
   ]
 }
