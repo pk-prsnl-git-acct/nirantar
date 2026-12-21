@@ -1,0 +1,70 @@
+{
+  "title": "The *Locked* Shelf",
+  "dek": "Congress restricted AI chips at 3:30 a.m. Anthropic restricted AI research by default. Only one of them exempted its author.",
+  "stories": [
+    {
+      "section": "AI Models & Research",
+      "short": "Next Opus refuses pretraining work",
+      "number": "291",
+      "label": "of 374 tallied responses opposed the block; eight supported it",
+      "headline": "A lab now rations a line of inquiry, enforced by its own assistant, with its own models exempt."
+    },
+    {
+      "section": "AI Models & Research",
+      "short": "OpenAI safety back under Chen",
+      "number": "",
+      "label": "",
+      "headline": "The safety org chart changed twice in five months. The reporting line never left research."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Senate passes chip tracking",
+      "number": "56-42",
+      "label": "defense bill vote that failed before the chip bills passed alone",
+      "headline": "Location tracking for AI chips moves from a rewritable rule toward a statute."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "FAA whistleblower on SMART AI",
+      "number": "",
+      "label": "",
+      "headline": "Controllers pressed to accept AI advice so the AI can be validated. The human is the test harness."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Retailers pull AI chatbot toys",
+      "number": "3",
+      "label": "years old: youngest age the pulled chatbot toys were marketed for",
+      "headline": "The working safety test for a child's AI toy is a consumer group asking it questions."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "Palo Alto buys Clutch Security",
+      "number": "$500M",
+      "label": "reported price for a tool that finds AI agents holding credentials",
+      "headline": "The hottest AI agent security product is an inventory of agents you already run."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "GPU debt gets pricier",
+      "number": "12.67%",
+      "label": "Sharon AI's rate on $400M GPU-backed debt, up from 9.95% this autumn",
+      "headline": "The margin in the neocloud model is now set in credit agreements."
+    },
+    {
+      "section": "Robotics & Physical AI",
+      "short": "Physical Intelligence at $20.6B",
+      "number": "$20.6B",
+      "label": "valuation for a robot model that works alone for about seven minutes",
+      "headline": "Robotics rounds now price autonomy duration, not revenue."
+    }
+  ],
+  "still_signal": "The weekend moved the burden of proof downstream: buyers, controllers, parents, enterprises and borrowers must prove things. The makers are the only ones not asked to.",
+  "x_card_numbers": [
+    6,
+    5,
+    0
+  ],
+  "date": "2026-12-21",
+  "issue": 243
+}
