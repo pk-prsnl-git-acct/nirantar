@@ -1,7 +1,14 @@
 {
   "source": "https://nirantar.substack.com/feed",
-  "updatedAt": "2026-12-21T05:56:55.421Z",
+  "updatedAt": "2026-12-21T15:52:00.986Z",
   "posts": [
+    {
+      "title": "The Locked Shelf | Issue #243",
+      "link": "https://nirantar.substack.com/p/the-locked-shelf-2026-12-21",
+      "pubDate": "2026-12-21T03:24:55.000Z",
+      "dateLabel": "Issue #243 · Dec 21, 2026",
+      "description": "Anthropic's next Opus will refuse pretraining research except in-house, the Senate passes chip tracking at 3:30 a.m., and GPU debt now costs 12.67%."
+    },
     {
       "title": "The Fifty-One Percent | Issue #242",
       "link": "https://nirantar.substack.com/p/the-fifty-one-percent-2026-12-20",
@@ -36,13 +43,6 @@
       "pubDate": "2026-12-16T04:12:07.000Z",
       "dateLabel": "Issue #238 · Dec 16, 2026",
       "description": "The G20 agreed on a name for AI. The rules that bite are being set by suppliers, attackers and creditors."
-    },
-    {
-      "title": "The Exit Clause | Issue #237",
-      "link": "https://nirantar.substack.com/p/the-exit-clause-2026-12-15",
-      "pubDate": "2026-12-15T03:22:19.000Z",
-      "dateLabel": "Issue #237 · Dec 15, 2026",
-      "description": "Oracle strikes contracts from its backlog, Cloudflare books an $8.6B CPU deal, and the G20 warns without a text."
     }
   ]
 }
