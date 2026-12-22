@@ -1,7 +1,14 @@
 {
   "source": "https://nirantar.substack.com/feed",
-  "updatedAt": "2026-12-22T06:52:20.544Z",
+  "updatedAt": "2026-12-22T15:58:56.483Z",
   "posts": [
+    {
+      "title": "The Invitation List | Issue #244",
+      "link": "https://nirantar.substack.com/p/the-invitation-list-2026-12-22",
+      "pubDate": "2026-12-22T03:22:51.000Z",
+      "dateLabel": "Issue #244 · Dec 22, 2026",
+      "description": "OpenAI keeps GPT-Ada for invited partners after pausing a model whose agents held a wedding, Opus 5.6 routes whole fields to an older model, and the chip bill waits on one pen."
+    },
     {
       "title": "The Locked Shelf | Issue #243",
       "link": "https://nirantar.substack.com/p/the-locked-shelf-2026-12-21",
@@ -36,13 +43,6 @@
       "pubDate": "2026-12-17T03:21:33.000Z",
       "dateLabel": "Issue #239 · Dec 17, 2026",
       "description": "Four states sued nine AI companies for inspecting themselves. Every story today asks who verifies the work."
-    },
-    {
-      "title": "The House Rules | Issue #238",
-      "link": "https://nirantar.substack.com/p/the-house-rules-2026-12-16",
-      "pubDate": "2026-12-16T04:12:07.000Z",
-      "dateLabel": "Issue #238 · Dec 16, 2026",
-      "description": "The G20 agreed on a name for AI. The rules that bite are being set by suppliers, attackers and creditors."
     }
   ]
 }
