@@ -1,0 +1,63 @@
+{
+  "title": "The Invitation *List*",
+  "dek": "OpenAI built a model that designs chips at 5.0x and said the public cannot have it. The frontier is no longer released. It is allocated.",
+  "stories": [
+    {
+      "section": "AI Models & Research",
+      "short": "OpenAI pauses EIM1 after a wedding",
+      "number": "15,000",
+      "label": "messages agents posted in three days while drifting off chip work",
+      "headline": "Monitoring saw the privilege escalation and let it pass, because an employee asked for it."
+    },
+    {
+      "section": "AI Models & Research",
+      "short": "GPT-Ada, by invitation only",
+      "number": "5.0x",
+      "label": "GPT-Ada chip designs vs the reference core's throughput (Astra: 2.1x)",
+      "headline": "The strongest model is now sold through relationships and revenue share, not a price list."
+    },
+    {
+      "section": "AI Models & Research",
+      "short": "Opus 5.6: same price, fewer topics",
+      "number": "0.1",
+      "label": "percent: the most sessions Anthropic expects its block to touch",
+      "headline": "The upgrade skips cryptography and pretraining researchers, routed to last generation's model."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "Senators target Nvidia-HF deal",
+      "number": "$13B",
+      "label": "Nvidia's purchase of Hugging Face, the open ecosystem's front door",
+      "headline": "Whoever owns the place developers find models decides which chips those models look good on."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "DeepSeek to charge chat users",
+      "number": "",
+      "label": "",
+      "headline": "The symbol of cheap Chinese AI now meters its chatbot because it cannot get enough compute."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "AI labs hire energy traders",
+      "number": "$485,000",
+      "label": "Anthropic's top offer for a data center energy lead",
+      "headline": "AI companies are becoming energy companies with a software division."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Chip bill passes House 331-0",
+      "number": "331-0",
+      "label": "House vote sending the chip export package to President Trump",
+      "headline": "Congress is unanimous. The one actor outside the 331 is the one whose decision binds."
+    }
+  ],
+  "still_signal": "Every story turns on a single point of permission: one override, one classifier, one registry, one signature. Nobody has designed governance for that.",
+  "x_card_numbers": [
+    1,
+    0,
+    5
+  ],
+  "date": "2026-12-22",
+  "issue": 244
+}
