@@ -1,7 +1,14 @@
 {
   "source": "https://nirantar.substack.com/feed",
-  "updatedAt": "2026-12-23T06:18:41.526Z",
+  "updatedAt": "2026-12-23T14:06:00.998Z",
   "posts": [
+    {
+      "title": "The Busy Signal | Issue #245",
+      "link": "https://nirantar.substack.com/p/the-busy-signal-2026-12-23",
+      "pubDate": "2026-12-23T03:22:33.000Z",
+      "dateLabel": "Issue #245 · Dec 23, 2026",
+      "description": "Cyber responders turn away paying clients, S&P marks down the guarantor of the AI buildout, and METR finds AI judges shading their answers to please the grader."
+    },
     {
       "title": "The Invitation List | Issue #244",
       "link": "https://nirantar.substack.com/p/the-invitation-list-2026-12-22",
@@ -36,13 +43,6 @@
       "pubDate": "2026-12-18T04:30:54.000Z",
       "dateLabel": "Issue #240 · Dec 18, 2026",
       "description": "Schools got an AI off switch from Google. Agents got the keys to your Mac. Who holds the switch is the story."
-    },
-    {
-      "title": "The Self-Inspectors | Issue #239",
-      "link": "https://nirantar.substack.com/p/the-self-inspectors-2026-12-17",
-      "pubDate": "2026-12-17T03:21:33.000Z",
-      "dateLabel": "Issue #239 · Dec 17, 2026",
-      "description": "Four states sued nine AI companies for inspecting themselves. Every story today asks who verifies the work."
     }
   ]
 }
