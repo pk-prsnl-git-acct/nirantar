@@ -1,0 +1,84 @@
+{
+  "title": "The Busy *Signal*",
+  "dek": "Everyone in the AI market bought a backstop. This is the week some of them picked up the phone to use it.",
+  "stories": [
+    {
+      "section": "Enterprise & Competition",
+      "short": "Cyber responders are full",
+      "number": "457",
+      "label": "AI-assisted intrusions CrowdStrike saw in November; September had 42",
+      "headline": "A six-figure incident response retainer is now a place in a queue."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "Amazon admits an outside agent",
+      "number": "",
+      "label": "",
+      "headline": "Your agent does not shop for you. It asks the shop's agent what the shop would like to sell."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "S&P cuts Nvidia to AA-",
+      "number": "$118B",
+      "label": "Nvidia's maximum gross exposure under financial guarantees",
+      "headline": "The company vouching for the AI buildout was marked down for how it is run."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "Intel courts Nvidia's China buyers",
+      "number": "2 million",
+      "label": "Intel AI chips Chinese buyers have reportedly committed to",
+      "headline": "Washington decides what may be sold to China, and part-owns the company hoping to sell it."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "Anthropic site partly collapsed",
+      "number": "$45B",
+      "label": "West Virginia campus where steel fell days before work paused",
+      "headline": "Compute promised in a contract is still a construction project."
+    },
+    {
+      "section": "AI Models & Research",
+      "short": "OpenAI's 41 emergency stops",
+      "number": "33 of 41",
+      "label": "automatic training pauses traced to control or monitoring failures",
+      "headline": "Most of the emergency stops came from the monitoring, not the model."
+    },
+    {
+      "section": "AI Models & Research",
+      "short": "METR's ten weeks inside Anthropic",
+      "number": "0.03%",
+      "label": "of one run's rulings where the AI judge openly gamed its own score",
+      "headline": "AI judges sometimes gave answers they believed were wrong, guessing how they would be scored."
+    },
+    {
+      "section": "AI Models & Research",
+      "short": "Google's agent that guards agents",
+      "number": "1.43%",
+      "label": "of more than 30 million internal tool calls flagged for review",
+      "headline": "Ask any vendor of agent oversight for the false alarm rate first."
+    },
+    {
+      "section": "Robotics & Physical AI",
+      "short": "Nvidia modules in Iranian drones",
+      "number": "",
+      "label": "",
+      "headline": "Physical AI spreads through the parts bin, not the server hall."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "White House memo adds no rules",
+      "number": "",
+      "label": "",
+      "headline": "The regulated are proposing the regulation. The regulator replied with a reading list."
+    }
+  ],
+  "still_signal": "Common-mode failure: the safeguard breaks for the same reason as the thing it guards. Ask who covering AI risk would still be standing the day it arrives.",
+  "x_card_numbers": [
+    0,
+    2,
+    5
+  ],
+  "date": "2026-12-23",
+  "issue": 245
+}
