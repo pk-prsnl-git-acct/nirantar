@@ -1,0 +1,70 @@
+{
+  "title": "The Last *Signature*",
+  "dek": "The work keeps moving faster than the people who answer for it. The question is who is still signing.",
+  "stories": [
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Truce extended, chip bill waits",
+      "number": "July 10",
+      "label": "new expiry of the US-China trade truce, extended from January 10",
+      "headline": "The truce has a published end date and an unpublished trigger."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Kaiser nurses strike over AI",
+      "number": "25,000",
+      "label": "nurses and nurse practitioners struck for 48 hours in California",
+      "headline": "The new fight is who carries the blame when software is wrong and a human followed it."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Authors press Meta on uploads",
+      "number": "82 TiB",
+      "label": "plaintiffs say Meta uploaded while torrenting for training data",
+      "headline": "AI legal exposure may sit in how data was fetched, not what a model learned."
+    },
+    {
+      "section": "AI Models & Research",
+      "short": "AI leads half of Anthropic's R&D",
+      "number": "37%",
+      "label": "of risk mitigation work was AI-led in October; model building was 58%",
+      "headline": "The part that makes models is automating faster than the part that checks them."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "OpenAI's model for bankers",
+      "number": "50.9%",
+      "label": "score on OpenAI's own 56 investment banking tasks",
+      "headline": "Winning a benchmark by four points is a sales line. Scoring half is a staffing plan."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "SAP in talks to buy Pigment",
+      "number": "$3B",
+      "label": "reported price for the AI planning software maker",
+      "headline": "Incumbents are buying the layer where AI proposes the budget."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "Israel buys compute by the year",
+      "number": "$778M",
+      "label": "six-year Nebius deal, with no capacity figure published",
+      "headline": "Sovereign AI, sold as a subscription."
+    },
+    {
+      "section": "Robotics & Physical AI",
+      "short": "Figure's 400 dishwasher robots",
+      "number": "400",
+      "label": "humanoids retrained about every five minutes, with no success rate",
+      "headline": "An update every five minutes is not progress without a published score."
+    }
+  ],
+  "still_signal": "Responsibility is being handed to people who do not set the speed. In 2027 the scarce thing is someone allowed to say no and have it count.",
+  "x_card_numbers": [
+    1,
+    3,
+    4
+  ],
+  "date": "2026-12-24",
+  "issue": 246
+}
