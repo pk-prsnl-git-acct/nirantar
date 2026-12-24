@@ -1,7 +1,14 @@
 {
   "source": "https://nirantar.substack.com/feed",
-  "updatedAt": "2026-12-24T06:27:11.337Z",
+  "updatedAt": "2026-12-24T14:11:02.538Z",
   "posts": [
+    {
+      "title": "The Last Signature | Issue #246",
+      "link": "https://nirantar.substack.com/p/the-last-signature-2026-12-24",
+      "pubDate": "2026-12-24T03:36:25.000Z",
+      "dateLabel": "Issue #246 · Dec 24, 2026",
+      "description": "A trade truce waits on one signature, 25,000 nurses strike partly over AI liability, and Anthropic says AI now leads half of its own research."
+    },
     {
       "title": "The Busy Signal | Issue #245",
       "link": "https://nirantar.substack.com/p/the-busy-signal-2026-12-23",
@@ -36,13 +43,6 @@
       "pubDate": "2026-12-19T03:20:57.000Z",
       "dateLabel": "Issue #241 · Dec 19, 2026",
       "description": "Four states sue for a model pause, Beijing claims a chip deal Nvidia already walked away from, and every big commitment today lacks a signature."
-    },
-    {
-      "title": "The Off Switch | Issue #240",
-      "link": "https://nirantar.substack.com/p/the-off-switch-2026-12-18",
-      "pubDate": "2026-12-18T04:30:54.000Z",
-      "dateLabel": "Issue #240 · Dec 18, 2026",
-      "description": "Schools got an AI off switch from Google. Agents got the keys to your Mac. Who holds the switch is the story."
     }
   ]
 }
