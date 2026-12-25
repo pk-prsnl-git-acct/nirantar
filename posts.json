@@ -1,7 +1,14 @@
 {
   "source": "https://nirantar.substack.com/feed",
-  "updatedAt": "2026-12-25T06:35:17.063Z",
+  "updatedAt": "2026-12-25T15:51:01.282Z",
   "posts": [
+    {
+      "title": "Asked Afterwards | Issue #247",
+      "link": "https://nirantar.substack.com/p/asked-afterwards-2026-12-25",
+      "pubDate": "2026-12-25T03:21:48.000Z",
+      "dateLabel": "Issue #247 · Dec 25, 2026",
+      "description": "A Dutch court halts Meta's camera glasses, Trump says he will sign the chip bill, and OpenAI asks for a cap while restarting a paused model."
+    },
     {
       "title": "The Last Signature | Issue #246",
       "link": "https://nirantar.substack.com/p/the-last-signature-2026-12-24",
@@ -36,13 +43,6 @@
       "pubDate": "2026-12-20T03:31:59.000Z",
       "dateLabel": "Issue #242 · Dec 20, 2026",
       "description": "OpenAI can identify its agents' key decisions half the time, Washington wants a kill switch in chips, and Google pays $1 billion for a default."
-    },
-    {
-      "title": "The Unsigned Terms | Issue #241",
-      "link": "https://nirantar.substack.com/p/the-unsigned-terms-2026-12-19",
-      "pubDate": "2026-12-19T03:20:57.000Z",
-      "dateLabel": "Issue #241 · Dec 19, 2026",
-      "description": "Four states sue for a model pause, Beijing claims a chip deal Nvidia already walked away from, and every big commitment today lacks a signature."
     }
   ]
 }
