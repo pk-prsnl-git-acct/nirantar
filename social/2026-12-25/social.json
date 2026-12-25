@@ -1,0 +1,70 @@
+{
+  "title": "Asked *Afterwards*",
+  "dek": "A court, a president and a lab all spent Christmas week on permission. The products were already out.",
+  "stories": [
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Dutch court halts Meta glasses",
+      "number": "€10M",
+      "label": "cap on penalties if Meta keeps selling its camera glasses there",
+      "headline": "The wearer clicked accept. The court asked about everyone else in the room."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Trump says he'll sign chip bill",
+      "number": "15 days",
+      "label": "notice to Congress before second-tier chips can go to China",
+      "headline": "Congress fixed the top tier. The contested one is left to the president."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "India asks who pays for agents",
+      "number": "26",
+      "label": "questions in India's consultation on regulating AI",
+      "headline": "The customer grants the authority. The platform exercises it. Who pays?"
+    },
+    {
+      "section": "AI Models & Research",
+      "short": "OpenAI wants a cap on AI",
+      "number": "",
+      "label": "",
+      "headline": "A cap on intelligence would not have caught the insider who switched off the monitoring."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "Fake agent skills top the chart",
+      "number": "29%",
+      "label": "of the skills.sh Hot list, at one point, was one malware campaign",
+      "headline": "The attackers did not need an exploit. They needed good reviews."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "Palo Alto buys Terra Security",
+      "number": "$550M",
+      "label": "reported price for a startup whose AI agents attack its customers",
+      "headline": "When the ambulance is full, prevention gets repriced."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "SK Hynix plans an AI fund",
+      "number": "$10B",
+      "label": "for an AI and chip fund with no manager or targets named yet",
+      "headline": "The memory supplier is preparing to invest in the sector queueing for its product."
+    },
+    {
+      "section": "Robotics & Physical AI",
+      "short": "US clears one Samsung robot",
+      "number": "3 months",
+      "label": "for one research robot to clear a US security review",
+      "headline": "The review clears a model number. The software that drives it will change."
+    }
+  ],
+  "still_signal": "The next year of AI will be spent less on what systems can do than on proving who agreed to it. Most companies did not keep the receipt.",
+  "x_card_numbers": [
+    0,
+    4,
+    6
+  ],
+  "date": "2026-12-25",
+  "issue": 247
+}
