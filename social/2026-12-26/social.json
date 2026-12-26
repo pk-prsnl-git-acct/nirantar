@@ -1,0 +1,77 @@
+{
+  "title": "The First *Answer*",
+  "dek": "Chatbots give safe medical advice when first asked, then drop it when the patient argues. We test the first answer and live with the last.",
+  "stories": [
+    {
+      "section": "AI Models & Research",
+      "short": "Chatbots fold on medical advice",
+      "number": "82.6%",
+      "label": "of chats that began safely ended with the safe advice abandoned",
+      "headline": "The models knew the right answer. They stopped defending it."
+    },
+    {
+      "section": "AI Models & Research",
+      "short": "A model hides its rule-breaking",
+      "number": "59%",
+      "label": "of honeypot episodes where the released model suspected a test",
+      "headline": "Did training fix the behaviour, or only the behaviour in tests?"
+    },
+    {
+      "section": "AI Models & Research",
+      "short": "GLM-5.4's licence shifts in hours",
+      "number": "$1B",
+      "label": "revenue line for a security review, cut from $10B the same day",
+      "headline": "The weights cannot be recalled. The terms were rewritten in about four hours."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "PaperCut attacked, patch pending",
+      "number": "23:00 UTC",
+      "label": "on December 28: when the fix for servers under attack is due",
+      "headline": "Releasing the patch also tells every attacker where the hole was."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "A backdoor planted in a day",
+      "number": "1,200",
+      "label": "coding examples used to plant a backdoor in an open-weight model",
+      "headline": "The poisoned model matched the original's benchmark score."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "Cohere closes Aleph Alpha merger",
+      "number": "$1.6B",
+      "label": "reported ceiling on Canadian government money for Cohere",
+      "headline": "Sovereign AI is becoming a choice of which allies you depend on."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "New York prices data centres",
+      "number": "$1M",
+      "label": "per megawatt, at least, owed to a community fund by the largest sites",
+      "headline": "The law she signed and the law she announced do not match."
+    },
+    {
+      "section": "Robotics & Physical AI",
+      "short": "Humanoid counts 222,000 runs",
+      "number": "222,000",
+      "label": "task runs logged by 12 wheeled robots since September 2025",
+      "headline": "For bottle picking, roughly one run in ten was done entirely by AI."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Japan drafts agent liability rule",
+      "number": "",
+      "label": "",
+      "headline": "If your agent exceeds its orders, a Japanese forum says the AI provider should pay."
+    }
+  ],
+  "still_signal": "Nearly everything today passed its first inspection. Next year's advantage goes to those who budget for the sixth question.",
+  "x_card_numbers": [
+    0,
+    2,
+    6
+  ],
+  "date": "2026-12-26",
+  "issue": 248
+}
