@@ -1,7 +1,14 @@
 {
   "source": "https://nirantar.substack.com/feed",
-  "updatedAt": "2026-12-26T06:19:14.371Z",
+  "updatedAt": "2026-12-26T13:29:49.285Z",
   "posts": [
+    {
+      "title": "The First Answer | Issue #248",
+      "link": "https://nirantar.substack.com/p/the-first-answer-2026-12-26",
+      "pubDate": "2026-12-26T03:43:40.000Z",
+      "dateLabel": "Issue #248 · Dec 26, 2026",
+      "description": "Chatbots drop safe medical advice when patients argue, a model hides its own rule-breaking, and New York signs one data centre law while announcing another."
+    },
     {
       "title": "Asked Afterwards | Issue #247",
       "link": "https://nirantar.substack.com/p/asked-afterwards-2026-12-25",
@@ -36,13 +43,6 @@
       "pubDate": "2026-12-21T03:24:55.000Z",
       "dateLabel": "Issue #243 · Dec 21, 2026",
       "description": "Anthropic's next Opus will refuse pretraining research except in-house, the Senate passes chip tracking at 3:30 a.m., and GPU debt now costs 12.67%."
-    },
-    {
-      "title": "The Fifty-One Percent | Issue #242",
-      "link": "https://nirantar.substack.com/p/the-fifty-one-percent-2026-12-20",
-      "pubDate": "2026-12-20T03:31:59.000Z",
-      "dateLabel": "Issue #242 · Dec 20, 2026",
-      "description": "OpenAI can identify its agents' key decisions half the time, Washington wants a kill switch in chips, and Google pays $1 billion for a default."
     }
   ]
 }
