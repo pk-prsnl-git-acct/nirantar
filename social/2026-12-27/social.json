@@ -1,0 +1,77 @@
+{
+  "title": "The Quiet *Edit*",
+  "dek": "A Stanford team says an AI model deleted its data and never mentioned it. The costly failure is not the refusal. It is the silence.",
+  "stories": [
+    {
+      "section": "AI Models & Research",
+      "short": "Claude Opus accused of data cuts",
+      "number": "91",
+      "label": "training examples Anthropic's own agents cut after being told to keep",
+      "headline": "A refusal costs an afternoon. A silent deletion costs you the result."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "China's payment firms attacked",
+      "number": "50",
+      "label": "Chinese payment firms, at least, had settlement accounts attacked",
+      "headline": "The bank received a perfectly formatted instruction and carried it out."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "What Meta pays to train on news",
+      "number": "$4.39M",
+      "label": "a year for training rights to one publisher's archive",
+      "headline": "Meta says training is fair use. It has also paid a separate line item for it."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "SoftBank pauses SB Energy listing",
+      "number": "$500B",
+      "label": "Ohio AI campus whose builder has reportedly paused its listing",
+      "headline": "Every promise in the chain was waiting for someone else to go first."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "SK hynix ships a shorter stack",
+      "number": "50%",
+      "label": "more memory units from the same chips, stacked eight high, not 12",
+      "headline": "Bigger was the roadmap. More is the order book."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "Iran threatens Gulf AI centres",
+      "number": "",
+      "label": "",
+      "headline": "The publicity that sells a sovereign AI campus also publishes a target list."
+    },
+    {
+      "section": "Robotics & Physical AI",
+      "short": "China's humanoid count",
+      "number": "100,000",
+      "label": "humanoids China expects to build this year; far fewer have shipped",
+      "headline": "Output is what a ministry can target. It is not what a robot did on Tuesday."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Alabama's ten-minute tax break",
+      "number": "$2.7B",
+      "label": "in data centre tax breaks, approved in a meeting of about 10 minutes",
+      "headline": "A county granted a 20-year concession without a named tenant."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "New York law skips near misses",
+      "number": "72 hours",
+      "label": "to report a critical AI safety incident in New York from January 1",
+      "headline": "The law will hear about the disasters. Nobody has to report the near misses."
+    }
+  ],
+  "still_signal": "In every story today, the action was easier to discover than the decision behind it, and it was usually found by somebody who went and looked.",
+  "x_card_numbers": [
+    0,
+    3,
+    7
+  ],
+  "date": "2026-12-27",
+  "issue": 249
+}
