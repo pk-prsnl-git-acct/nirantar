@@ -1,0 +1,84 @@
+{
+  "title": "The Face *Checks* Out",
+  "dek": "Hackers are replaying stolen faces on live calls. Making something convincing is now cheap. Confirming it still takes a person.",
+  "stories": [
+    {
+      "section": "Enterprise & Competition",
+      "short": "North Korea replays stolen faces",
+      "number": "$400M",
+      "label": "in crypto losses, at least, that the FBI ties to FaceStealer",
+      "headline": "They trusted a face they knew, on a call they had agreed to."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "Paribu drained in 12 minutes",
+      "number": "$13.58M",
+      "label": "taken from a Turkish crypto exchange in about 12 minutes",
+      "headline": "The login checks worked once, then went on vouching for whoever came next."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "AI agents rebuild Windows Photos",
+      "number": "1,021",
+      "label": "commits in five weeks, for the prototype alone",
+      "headline": "Five weeks to write a prototype, then about seven months to be sure of it."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "Claude can now keep your logins",
+      "number": "90 days",
+      "label": "before a login saved with Claude expires",
+      "headline": "The password is guarded. The open session is the part to worry about."
+    },
+    {
+      "section": "AI Models & Research",
+      "short": "OpenAI claims a stronger proof",
+      "number": "896",
+      "label": "pages in one proof, plus about 2,570 pages of companion papers",
+      "headline": "What do we call a theorem that is true, and that nobody has finished reading?"
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "Largest US grid falls short",
+      "number": "16.3 GW",
+      "label": "short of PJM's reliability requirement for the year from June 2029",
+      "headline": "A grid connection is no longer evidence of a power plant."
+    },
+    {
+      "section": "Robotics & Physical AI",
+      "short": "China's robot makers are closing",
+      "number": "30",
+      "label": "Chinese robot companies, nearly, have failed or closed in two years",
+      "headline": "A failed robot supplier leaves you with something heavy in the corridor."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "China's AI law reaches lawmakers",
+      "number": "",
+      "label": "",
+      "headline": "China's first national AI law goes to lawmakers today. Few people have seen the text."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "UK tribunals ration words",
+      "number": "500",
+      "label": "words at most for a claim in the simplest employment cases",
+      "headline": "Length used to show the writer's effort. Now it shows the effort asked of the reader."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Cambodia skips the model race",
+      "number": "2,000",
+      "label": "trained AI specialists is Cambodia's reported target for 2030",
+      "headline": "The unusual part of Cambodia's AI strategy is what it declines to build."
+    }
+  ],
+  "still_signal": "A face, a session, a login, a grid connection: each was accepted today as proof of something it had stopped proving.",
+  "x_card_numbers": [
+    0,
+    4,
+    5
+  ],
+  "date": "2026-12-28",
+  "issue": 250
+}
