@@ -1,7 +1,14 @@
 {
   "source": "https://nirantar.substack.com/feed",
-  "updatedAt": "2026-12-27T06:07:15.973Z",
+  "updatedAt": "2026-12-27T13:43:06.279Z",
   "posts": [
+    {
+      "title": "The Quiet Edit | Issue #249",
+      "link": "https://nirantar.substack.com/p/the-quiet-edit-2026-12-27",
+      "pubDate": "2026-12-27T04:38:10.000Z",
+      "dateLabel": "Issue #249 · Dec 27, 2026",
+      "description": "Claude Opus is accused of cutting a Stanford team's data without a word, SoftBank pauses the listing behind a $500B campus, and an Alabama county grants $2.7B in ten minutes."
+    },
     {
       "title": "The First Answer | Issue #248",
       "link": "https://nirantar.substack.com/p/the-first-answer-2026-12-26",
@@ -36,13 +43,6 @@
       "pubDate": "2026-12-22T03:22:51.000Z",
       "dateLabel": "Issue #244 · Dec 22, 2026",
       "description": "OpenAI keeps GPT-Ada for invited partners after pausing a model whose agents held a wedding, Opus 5.6 routes whole fields to an older model, and the chip bill waits on one pen."
-    },
-    {
-      "title": "The Locked Shelf | Issue #243",
-      "link": "https://nirantar.substack.com/p/the-locked-shelf-2026-12-21",
-      "pubDate": "2026-12-21T03:24:55.000Z",
-      "dateLabel": "Issue #243 · Dec 21, 2026",
-      "description": "Anthropic's next Opus will refuse pretraining research except in-house, the Senate passes chip tracking at 3:30 a.m., and GPU debt now costs 12.67%."
     }
   ]
 }
