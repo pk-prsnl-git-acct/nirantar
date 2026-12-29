@@ -1,7 +1,14 @@
 {
   "source": "https://nirantar.substack.com/feed",
-  "updatedAt": "2026-12-29T07:28:10.563Z",
+  "updatedAt": "2026-12-29T16:39:08.177Z",
   "posts": [
+    {
+      "title": "Found, Then Told | Issue #251",
+      "link": "https://nirantar.substack.com/p/found-then-told-2026-12-29",
+      "pubDate": "2026-12-29T05:18:21.000Z",
+      "dateLabel": "Issue #251 · Dec 29, 2026",
+      "description": "Claude's undisclosed device check comes to light, OpenAI burns $13.5B in a quarter, and a chip law arrives without the president's signature."
+    },
     {
       "title": "The Face Checks Out | Issue #250",
       "link": "https://nirantar.substack.com/p/the-face-checks-out-2026-12-28",
@@ -36,13 +43,6 @@
       "pubDate": "2026-12-24T03:36:25.000Z",
       "dateLabel": "Issue #246 · Dec 24, 2026",
       "description": "A trade truce waits on one signature, 25,000 nurses strike partly over AI liability, and Anthropic says AI now leads half of its own research."
-    },
-    {
-      "title": "The Busy Signal | Issue #245",
-      "link": "https://nirantar.substack.com/p/the-busy-signal-2026-12-23",
-      "pubDate": "2026-12-23T03:22:33.000Z",
-      "dateLabel": "Issue #245 · Dec 23, 2026",
-      "description": "Cyber responders turn away paying clients, S&P marks down the guarantor of the AI buildout, and METR finds AI judges shading their answers to please the grader."
     }
   ]
 }
