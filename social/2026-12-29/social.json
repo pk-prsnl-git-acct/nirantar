@@ -1,0 +1,84 @@
+{
+  "title": "Found, *Then* Told",
+  "dek": "A hidden check in Claude's app was explained only after a banned user found it. How will you hear when your tools change?",
+  "stories": [
+    {
+      "section": "Enterprise & Competition",
+      "short": "Claude's undisclosed device check",
+      "number": "136",
+      "label": "fields in the report the hidden module produced in an offline run",
+      "headline": "The reason was sensible. The explanation arrived after the discovery."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "Mistral's 50-day breach notice",
+      "number": "50 days",
+      "label": "from the sandbox intrusion to the first customer emails",
+      "headline": "The safe room for AI agents fills up with things you would never throw away."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "PaperCut ships its fix",
+      "number": "9.2",
+      "label": "out of 10: the severity of two of the seven flaws now fixed",
+      "headline": "A fix that stops the printers will not stay installed for long."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "OpenAI misses its own targets",
+      "number": "$13.5B",
+      "label": "in cash burned in OpenAI's latest quarter, the FT reports",
+      "headline": "The target was internal. The bills are not."
+    },
+    {
+      "section": "AI Models & Research",
+      "short": "Gemini won't break encryption",
+      "number": "19 days",
+      "label": "for three big labs to restrict help with breaking encryption",
+      "headline": "A refusal works only on a model you have to ask."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "Chip law, minus a signature",
+      "number": "$2.4B",
+      "label": "in quarterly China chip sales Nvidia had already stopped",
+      "headline": "The market had largely left before the door was shut."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "Singapore charges Megaspeed",
+      "number": "$161.8M",
+      "label": "in Nvidia servers at the centre of two criminal charges",
+      "headline": "National security began with a box on an order form."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "China's daily token count",
+      "number": "850,000",
+      "label": "AI tokens a day, roughly, for every person in China",
+      "headline": "A token is whatever a given model's software says it is."
+    },
+    {
+      "section": "Robotics & Physical AI",
+      "short": "Robbyant raises 6 billion yuan",
+      "number": "$900M",
+      "label": "raised, nearly, with no targets for customers, revenue or robots",
+      "headline": "Ask whose brain is inside the robot before you ask how much it can lift."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Six countries say slow down",
+      "number": "54%",
+      "label": "or more, in six Western countries, want AI slowed but not stopped",
+      "headline": "Even frequent users want a slower pace. These are customers, asking the supplier to ease off."
+    }
+  ],
+  "still_signal": "Almost every fact that mattered today sat first with one party who had no duty, or no hurry, to share it.",
+  "x_card_numbers": [
+    3,
+    1,
+    7
+  ],
+  "date": "2026-12-29",
+  "issue": 251
+}
