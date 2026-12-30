@@ -1,0 +1,77 @@
+{
+  "title": "Strictly *Voluntary*",
+  "dek": "Google's models now refuse to help break encryption. Code from two of them was stolen over Christmas. A copy need not refuse.",
+  "stories": [
+    {
+      "section": "Enterprise & Competition",
+      "short": "Google's Gemini code is stolen",
+      "number": "four days",
+      "label": "from the end of the break-in to Google's public disclosure",
+      "headline": "Google says code was copied. It has not said whether the weights went too."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "UK: keep bank logins from agents",
+      "number": "12%",
+      "label": "of UK adults would let an agent invest £100 without approving trades",
+      "headline": "A limit typed into a chat is a request. A limit set in the app is a control."
+    },
+    {
+      "section": "AI Models & Research",
+      "short": "DeepSeek's 23-cent break-in",
+      "number": "23 cents",
+      "label": "for one run across a simulated company network",
+      "headline": "Thirteen models refused to attack. That removed 13 attackers and no attacks."
+    },
+    {
+      "section": "AI Models & Research",
+      "short": "More AI tokens, same bill",
+      "number": "89%",
+      "label": "rise in AI token use since the summer, while spending stayed flat",
+      "headline": "Cheaper use brought more use. The extra revenue has yet to arrive."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "Italy backs away from EU AI plant",
+      "number": "€1B",
+      "label": "in EU support on offer per large site, and Italy looks set not to bid",
+      "headline": "Sovereignty is a preference. People do not always pay for their preferences."
+    },
+    {
+      "section": "Robotics & Physical AI",
+      "short": "Korea lets humanoids off the fence",
+      "number": "2028",
+      "label": "when the international standard for self-balancing robots is expected",
+      "headline": "The caged robot gets inspected. The one that walks among the staff gets a checklist."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Meta's AI chief, on tape",
+      "number": "45-minute",
+      "label": "private talk to founders, now public in part",
+      "headline": "The apology dealt with the words and left the forecast standing."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Five AI chiefs head to Congress",
+      "number": "48 hours",
+      "label": "the incident reporting deadline House Democrats want",
+      "headline": "What counts as an incident, and who decides when the clock starts?"
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Colorado's AI law starts, quietly",
+      "number": "January 1",
+      "label": "when Colorado's law on automated decisions takes effect",
+      "headline": "In force on Friday, enforced at some later date. Keep the records anyway."
+    }
+  ],
+  "still_signal": "Count how many of today's limits work only if the limited party agrees. The brakes that did hold were commercial.",
+  "x_card_numbers": [
+    2,
+    1,
+    3
+  ],
+  "date": "2026-12-30",
+  "issue": 252
+}
