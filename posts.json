@@ -1,7 +1,14 @@
 {
   "source": "https://nirantar.substack.com/feed",
-  "updatedAt": "2026-12-30T06:54:19.259Z",
+  "updatedAt": "2026-12-30T16:19:12.157Z",
   "posts": [
+    {
+      "title": "Strictly Voluntary | Issue #252",
+      "link": "https://nirantar.substack.com/p/strictly-voluntary-2026-12-30",
+      "pubDate": "2026-12-30T03:29:55.000Z",
+      "dateLabel": "Issue #252 · Dec 30, 2026",
+      "description": "Gemini code is stolen through an employee login, a 23-cent break-in tops a hacking test, and Korea takes down the robot fence."
+    },
     {
       "title": "Found, Then Told | Issue #251",
       "link": "https://nirantar.substack.com/p/found-then-told-2026-12-29",
@@ -36,13 +43,6 @@
       "pubDate": "2026-12-25T03:21:48.000Z",
       "dateLabel": "Issue #247 · Dec 25, 2026",
       "description": "A Dutch court halts Meta's camera glasses, Trump says he will sign the chip bill, and OpenAI asks for a cap while restarting a paused model."
-    },
-    {
-      "title": "The Last Signature | Issue #246",
-      "link": "https://nirantar.substack.com/p/the-last-signature-2026-12-24",
-      "pubDate": "2026-12-24T03:36:25.000Z",
-      "dateLabel": "Issue #246 · Dec 24, 2026",
-      "description": "A trade truce waits on one signature, 25,000 nurses strike partly over AI liability, and Anthropic says AI now leads half of its own research."
     }
   ]
 }
