@@ -1,0 +1,77 @@
+{
+  "title": "Copying the *Tenant*",
+  "dek": "Anthropic rents its computers from SpaceX. SpaceX engineers reportedly used Anthropic's model to train a rival. Neither has moved out.",
+  "stories": [
+    {
+      "section": "Enterprise & Competition",
+      "short": "SpaceX, Grok and Claude's answers",
+      "number": "$3.1B",
+      "label": "a month Anthropic expected to pay SpaceX for computing",
+      "headline": "The landlord had been copying the tenant's homework, the Times reports."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "A $100,000 plan, then a block",
+      "number": "$100,000",
+      "label": "what one researcher says he paid for a year of Claude",
+      "headline": "The terms you signed describe the product on the day you signed."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "Oracle's loan for OpenAI chips",
+      "number": "$15.7B",
+      "label": "Oracle can borrow, reportedly from the chip's co-designer",
+      "headline": "An order financed by the seller is evidence that the seller wants the order."
+    },
+    {
+      "section": "AI Models & Research",
+      "short": "NSA names the weak encryption",
+      "number": "365 days",
+      "label": "until the US stops approving P-256 for new use",
+      "headline": "The older lock is not on the at-risk list. The newer one is."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "Moore Threads takes on Nvidia",
+      "number": "256",
+      "label": "chips in its system, against 72 in the Nvidia rack it says it beats",
+      "headline": "Six per cent faster, with more than three times the chips."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "A gas plant for a secret client",
+      "number": "1.2 GW",
+      "label": "Texas gas plant for an AI customer that has not been named",
+      "headline": "The contract is likely to outlast the machines it was signed to feed."
+    },
+    {
+      "section": "Robotics & Physical AI",
+      "short": "China gives robots ID numbers",
+      "number": "354,000",
+      "label": "industrial robots installed in China in 2025, a record",
+      "headline": "A serial number is dull until something fails."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "California bans chatbot toys",
+      "number": "$1,000",
+      "label": "per violation, or actual damages if greater, by most legal readings",
+      "headline": "The bear may not talk back. The tablet beside it still can."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "India's AI money goes to six",
+      "number": "80%",
+      "label": "of India's AI startup funding, nearly, went to six companies",
+      "headline": "Investors are paying for the machines first, and waiting to see who uses them."
+    }
+  ],
+  "still_signal": "Almost everyone in AI now does two jobs that used to be kept apart. Growth hides a conflict of interest better than any contract.",
+  "x_card_numbers": [
+    0,
+    3,
+    2
+  ],
+  "date": "2026-12-31",
+  "issue": 253
+}
