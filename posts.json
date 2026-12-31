@@ -1,7 +1,14 @@
 {
   "source": "https://nirantar.substack.com/feed",
-  "updatedAt": "2026-12-31T06:56:43.414Z",
+  "updatedAt": "2026-12-31T16:33:48.646Z",
   "posts": [
+    {
+      "title": "Copying the Tenant | Issue #253",
+      "link": "https://nirantar.substack.com/p/copying-the-tenant-2026-12-31",
+      "pubDate": "2026-12-31T03:24:10.000Z",
+      "dateLabel": "Issue #253 · Dec 31, 2026",
+      "description": "SpaceX engineers reportedly trained Grok on Claude, the NSA names the encryption at risk, and California bans the talking bear."
+    },
     {
       "title": "Strictly Voluntary | Issue #252",
       "link": "https://nirantar.substack.com/p/strictly-voluntary-2026-12-30",
@@ -36,13 +43,6 @@
       "pubDate": "2026-12-26T03:43:40.000Z",
       "dateLabel": "Issue #248 · Dec 26, 2026",
       "description": "Chatbots drop safe medical advice when patients argue, a model hides its own rule-breaking, and New York signs one data centre law while announcing another."
-    },
-    {
-      "title": "Asked Afterwards | Issue #247",
-      "link": "https://nirantar.substack.com/p/asked-afterwards-2026-12-25",
-      "pubDate": "2026-12-25T03:21:48.000Z",
-      "dateLabel": "Issue #247 · Dec 25, 2026",
-      "description": "A Dutch court halts Meta's camera glasses, Trump says he will sign the chip bill, and OpenAI asks for a cap while restarting a paused model."
     }
   ]
 }
