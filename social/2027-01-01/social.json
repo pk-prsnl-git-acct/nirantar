@@ -1,0 +1,77 @@
+{
+  "title": "Owed an *Explanation*",
+  "dek": "From today Colorado gives companies 30 days to say what the software did. Getting an explanation once you already need one is harder.",
+  "stories": [
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Colorado's AI law meets Meta",
+      "number": "30 days",
+      "label": "to explain what software did in an unfavourable decision",
+      "headline": "\"A human decided\" is an answer that now invites a second question."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "Anthropic puts security first",
+      "number": "",
+      "label": "",
+      "headline": "Not breached and merely lucky will send you the same reassuring email."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "The Pentagon's SpaceX option",
+      "number": "$2.84B",
+      "label": "ceiling on a no-bid SpaceX deal with $20M committed so far",
+      "headline": "A trial with room for billions is a generous definition of a trial."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "Gemini Flash doubles in price",
+      "number": "$1.50",
+      "label": "per million input tokens from today, up from $0.75",
+      "headline": "The product has not improved overnight. It has stopped being on offer."
+    },
+    {
+      "section": "AI Models & Research",
+      "short": "Grok 5 tops its own exam",
+      "number": "85.3%",
+      "label": "on TeslaBench, a test built from Tesla's own engineering work",
+      "headline": "First at home, fourth on the independent index."
+    },
+    {
+      "section": "AI Models & Research",
+      "short": "A proof nobody can explain",
+      "number": "145",
+      "label": "pages, roughly, in OpenAI's extended Riemann hypothesis proof",
+      "headline": "The computer says it checks out. The experts cannot yet say why it works."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "Korea's record chip exports",
+      "number": "258.5%",
+      "label": "rise in South Korea's chip exports in December, year on year",
+      "headline": "Korea's best product is hurting its other products."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "Huawei's memory problem",
+      "number": "800,000",
+      "label": "AI chips China's own memory can support in 2027, by one estimate",
+      "headline": "Huawei reportedly plans over 2 million. The scarce part is the memory."
+    },
+    {
+      "section": "Robotics & Physical AI",
+      "short": "Tesla's robots play football",
+      "number": "159",
+      "label": "seconds of edited video, with no price, weight or unit count",
+      "headline": "Ask for the success rate over 100 unedited attempts at one dull job."
+    }
+  ],
+  "still_signal": "Explanations used to come free, because a person had made the decision and could be asked. In 2027 you will have to specify them in advance, and pay.",
+  "x_card_numbers": [
+    0,
+    2,
+    6
+  ],
+  "date": "2027-01-01",
+  "issue": 254
+}
