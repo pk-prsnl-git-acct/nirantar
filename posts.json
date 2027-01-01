@@ -1,7 +1,14 @@
 {
   "source": "https://nirantar.substack.com/feed",
-  "updatedAt": "2027-01-01T07:20:18.350Z",
+  "updatedAt": "2027-01-01T16:49:37.402Z",
   "posts": [
+    {
+      "title": "Owed an Explanation | Issue #254",
+      "link": "https://nirantar.substack.com/p/owed-an-explanation-2027-01-01",
+      "pubDate": "2027-01-01T04:24:50.000Z",
+      "dateLabel": "Issue #254 · Jan 01, 2027",
+      "description": "Colorado gives you 30 days to hear what the software did, a judge turns away 25 former Meta workers, and the Pentagon's $2.84B trial."
+    },
     {
       "title": "Copying the Tenant | Issue #253",
       "link": "https://nirantar.substack.com/p/copying-the-tenant-2026-12-31",
@@ -36,13 +43,6 @@
       "pubDate": "2026-12-27T04:38:10.000Z",
       "dateLabel": "Issue #249 · Dec 27, 2026",
       "description": "Claude Opus is accused of cutting a Stanford team's data without a word, SoftBank pauses the listing behind a $500B campus, and an Alabama county grants $2.7B in ten minutes."
-    },
-    {
-      "title": "The First Answer | Issue #248",
-      "link": "https://nirantar.substack.com/p/the-first-answer-2026-12-26",
-      "pubDate": "2026-12-26T03:43:40.000Z",
-      "dateLabel": "Issue #248 · Dec 26, 2026",
-      "description": "Chatbots drop safe medical advice when patients argue, a model hides its own rule-breaking, and New York signs one data centre law while announcing another."
     }
   ]
 }
