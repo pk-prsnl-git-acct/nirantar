@@ -1,0 +1,77 @@
+{
+  "title": "Closed for *Repairs*",
+  "dek": "Italian banks went offline for 85 hours to mend flaws that AI now makes easy to find. This weekend the careful thing to do was to close.",
+  "stories": [
+    {
+      "section": "Enterprise & Competition",
+      "short": "Italian banks switch off",
+      "number": "5 million",
+      "label": "customers blocked from online services by a Christmas attack",
+      "headline": "Competing banks share one engine room. When it closes, they close together."
+    },
+    {
+      "section": "Enterprise & Competition",
+      "short": "ChatGPT's switch didn't switch",
+      "number": "1 MiB",
+      "label": "of code could leave per message, with privacy settings switched off",
+      "headline": "A privacy switch is a request passed between teams. One team missed it."
+    },
+    {
+      "section": "AI Models & Research",
+      "short": "A giant open model for $7.5M",
+      "number": "$7.5M",
+      "label": "for River's final training run, without salaries or experiments",
+      "headline": "The $1.1B it raised bought the freedom to know which 25 days to run."
+    },
+    {
+      "section": "AI Models & Research",
+      "short": "Random numbers in 750 papers",
+      "number": "750",
+      "label": "papers, roughly, appear to show random numbers as real data",
+      "headline": "The audit caught the people who did not change the default."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "Everyone hedges against Nvidia",
+      "number": "75%",
+      "label": "of Crux AI's planned 2027 Google chip capacity goes to Meta",
+      "headline": "Rivals can copy a chip strategy. They cannot rent a board already promised."
+    },
+    {
+      "section": "Infrastructure & Hardware",
+      "short": "4,400 MW for an unnamed customer",
+      "number": "4,400 MW",
+      "label": "of new generation for one data centre with no public name or site",
+      "headline": "Investors know the spending. The neighbours don't know they are neighbours."
+    },
+    {
+      "section": "Robotics & Physical AI",
+      "short": "London's robotaxis wait",
+      "number": "",
+      "label": "",
+      "headline": "The cars are learning London's roads. Learning its institutions is taking longer."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "China's AI law, in full",
+      "number": "30 days",
+      "label": "notice before a provider of \"key\" AI could end a service",
+      "headline": "Two protections that buyers in freer markets still have to negotiate for."
+    },
+    {
+      "section": "Policy, Economy & Society",
+      "short": "New York's register of six",
+      "number": "72 hours",
+      "label": "to report a critical AI safety incident in New York",
+      "headline": "Open weights have no office to send a form to."
+    }
+  ],
+  "still_signal": "Every story today has a fast half and a slow half. Soon everyone will have the fast half. The advantage belongs to whoever owns the repair crew, the factory or the signature.",
+  "x_card_numbers": [
+    0,
+    3,
+    5
+  ],
+  "date": "2027-01-02",
+  "issue": 255
+}
